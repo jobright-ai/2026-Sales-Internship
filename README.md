@@ -57,11 +57,16 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Continental](https://www.continental.com)** | **[Intern - Sales, Summer 2027 - Truck Tire](https://jobright.ai/jobs/info/6a7b71e13b399d106e4d672c?utm_campaign=1051&utm_source=git)** | Fort Mill, SC, United States | On Site | Dec 01 |
+| **[Career Launch Tech Initiative](www.careerslaunch.org)** | **[Business Development Intern](https://jobright.ai/jobs/info/6b0f9dfe7f9bce3d56c5bac1?utm_campaign=1051&utm_source=git)** | Los Angeles, CA, United States | Remote | Dec 01 |
+| **[Wager Chatter](https://wagerchatter.com/)** | **[Sales & Business Development Intern](https://jobright.ai/jobs/info/6b0f98c74b9d4901f11d5afb?utm_campaign=1051&utm_source=git)** | Alberta, Canada | On Site | Dec 01 |
 | **[VMI Worldwide](http://vmiworldwide.com)** | **[Distribution Intern](https://jobright.ai/jobs/info/6b0f955e4b9d4901f11d5a75?utm_campaign=1051&utm_source=git)** | Los Angeles, CA, United States | On Site | Dec 01 |
 | **[Wager Chatter](https://wagerchatter.com/)** | **[Sales & Business Development Intern](https://jobright.ai/jobs/info/6b0f8cd930338aab090ac3eb?utm_campaign=1051&utm_source=git)** | New Jersey, United States | On Site | Dec 01 |
 | **[TikTok](https://www.tiktok.com)** | **[Seller Acquisition & Incubation Project Intern (TikTok shop-CA operation) - 2027 Start](https://jobright.ai/jobs/info/6b0f837a4b9d4901f11d50f9?utm_campaign=1051&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 01 |
 | **[Wager Chatter](https://wagerchatter.com/)** | **[Sales & Business Development Intern](https://jobright.ai/jobs/info/6b0f810da4a88ed18814d008?utm_campaign=1051&utm_source=git)** | Ontario, Canada | On Site | Dec 01 |
 | **[Harbour Capital Corporation](http://harbourcapital.com)** | **[2025 SUMMER SALES INTERNSHIP PROGRAM](https://jobright.ai/jobs/info/6b0f8101a82a4233599bba3e?utm_campaign=1051&utm_source=git)** | Newington, NH, United States | On Site | Dec 01 |
+| **[Wager Chatter](https://wagerchatter.com/)** | **[Sales & Business Development Intern](https://jobright.ai/jobs/info/6b0f9afe4b9d4901f11d5c20?utm_campaign=1051&utm_source=git)** | Michigan, United States | On Site | Dec 01 |
+| **[VIRTUALSALES](https://www.linkedin.com/company/106884819)** | **[Sales Intern - Student Athletes](https://jobright.ai/jobs/info/6b0f991f30338aab090ac65a?utm_campaign=1051&utm_source=git)** | United States | Remote | Dec 01 |
 | **[Esri](https://www.esri.com)** | **[Global Business Development Internship](https://jobright.ai/jobs/info/6b0f783ba82a4233599bb400?utm_campaign=1051&utm_source=git)** | Charlotte, NC, United States | On Site | Dec 01 |
 | **[Principal Financial Group](https://www.principalam.com/)** | **[Sales Internship - Workplace Benefits (Summer 2027) *Updated Location*](https://jobright.ai/jobs/info/6b0f400d3537ca63765f5be2?utm_campaign=1051&utm_source=git)** | Houston, TX, United States | On Site | Dec 01 |
 | **[Santander](https://www.santander.com)** | **[2027 Auto Dealer Commercial Services Summer Program](https://jobright.ai/jobs/info/6b0f0a679494bbeafd9afbe2?utm_campaign=1051&utm_source=git)** | Dallas, TX, United States | On Site | Dec 01 |
@@ -75,8 +80,8 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Retail Operations Intern - West Chester, PA](https://jobright.ai/jobs/info/6b0f640eadb1c9c7ace6cce9?utm_campaign=1051&utm_source=git)** | Exton, PA, United States | On Site | Dec 01 |
 | ↳ | **[Retail Operations Intern - Quakertown/Souderton, PA](https://jobright.ai/jobs/info/6b0f63f831395938f8c40c56?utm_campaign=1051&utm_source=git)** | Quakertown, PA, United States | On Site | Dec 01 |
 | ↳ | **[Retail Operations Intern - Lehigh Valley, PA](https://jobright.ai/jobs/info/6b0f63e93537ca63765f714d?utm_campaign=1051&utm_source=git)** | Easton, PA, United States | On Site | Dec 01 |
-| ↳ | **[Retail Operations Intern - Carlisle, PA](https://jobright.ai/jobs/info/6b0f63e9f9455b0083ac1a39?utm_campaign=1051&utm_source=git)** | Carlisle, PA, United States | On Site | Dec 01 |
 | ↳ | **[Retail Operations Intern - Riverwalk (Philadelphia, PA)](https://jobright.ai/jobs/info/6b0f63e931395938f8c40c44?utm_campaign=1051&utm_source=git)** | Philadelphia, PA, United States | On Site | Dec 01 |
+| ↳ | **[Retail Operations Intern - Carlisle, PA](https://jobright.ai/jobs/info/6b0f63e9f9455b0083ac1a39?utm_campaign=1051&utm_source=git)** | Carlisle, PA, United States | On Site | Dec 01 |
 | ↳ | **[Retail Operations Intern - Broomall/Audobon, PA](https://jobright.ai/jobs/info/6b0f63d1e67c242f779415d8?utm_campaign=1051&utm_source=git)** | Broomall, PA, United States | On Site | Dec 01 |
 | ↳ | **[Retail Operations Intern - Winchester, VA](https://jobright.ai/jobs/info/6b0f63c6f9455b0083ac1a27?utm_campaign=1051&utm_source=git)** | Winchester, VA, United States | On Site | Dec 01 |
 | **[Wager Chatter](https://wagerchatter.com/)** | **[Sales & Business Development Intern](https://jobright.ai/jobs/info/6b0f63c53537ca63765f7138?utm_campaign=1051&utm_source=git)** | Pennsylvania, United States | On Site | Dec 01 |
@@ -89,18 +94,18 @@ For a complete list, click the following sortable link below:
 | **[Granite Telecommunications](http://www.granitenet.com/)** | **[Business Development Sales Intern](https://jobright.ai/jobs/info/6b0f3c31e67c242f7793feba?utm_campaign=1051&utm_source=git)** | West Palm Beach, FL, United States | On Site | Dec 01 |
 | ↳ | **[Business Development Sales Intern](https://jobright.ai/jobs/info/6abbbdeed6acfd3dd29f9aa4?utm_campaign=1051&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 01 |
 | ↳ | **[Business Development Sales Intern](https://jobright.ai/jobs/info/6ae0b2325a5afc94bd2c6310?utm_campaign=1051&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 01 |
-| ↳ | **[Business Development Sales Intern](https://jobright.ai/jobs/info/6b04a50e2d88b678f117855a?utm_campaign=1051&utm_source=git)** | Lincoln, RI, United States | On Site | Dec 01 |
 | ↳ | **[Business Development Sales Intern](https://jobright.ai/jobs/info/6aa942753387a3d9b67d41fd?utm_campaign=1051&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 01 |
+| ↳ | **[Business Development Sales Intern](https://jobright.ai/jobs/info/6b04a50e2d88b678f117855a?utm_campaign=1051&utm_source=git)** | Lincoln, RI, United States | On Site | Dec 01 |
 | **[Hyland](http://www.hyland.com)** | **[Revenue Operations Intern](https://jobright.ai/jobs/info/6b0f44f0adb1c9c7ace6ba03?utm_campaign=1051&utm_source=git)** | United States | Remote | Dec 01 |
 | **[IMG Academy](https://www.imgacademy.com)** | **[Strategic Partnerships Intern, Summer 2027](https://jobright.ai/jobs/info/6b0f277631395938f8c3e145?utm_campaign=1051&utm_source=git)** | Bradenton, FL, United States | On Site | Dec 01 |
 | **[LOFT](https://www.loft.com)** | **[Sales Lead (SLPT) -Lane Bryant](https://jobright.ai/jobs/info/6a73d9f28cd88e7ccbf5aae0?utm_campaign=1051&utm_source=git)** | American Fork, UT, United States | On Site | Dec 01 |
 | **[Nucor Corporation](http://www.nucor.com)** | **[Sales & Business Development Intern (Summer 2027)](https://jobright.ai/jobs/info/6b0f37313537ca63765f5796?utm_campaign=1051&utm_source=git)** | Kansas City, KS, United States | On Site | Dec 01 |
 | **[Ohio Cat](http://www.ohiocat.com)** | **[Sales Paid Internship](https://jobright.ai/jobs/info/6b0f0bca7e6652edfa94e22e?utm_campaign=1051&utm_source=git)** | Broadview Heights, OH, United States | On Site | Dec 01 |
 | **[The Bluebird Group](http://www.thebluebirdgrp.com)** | **[Operations Intern - Digital Commerce](https://jobright.ai/jobs/info/6b0f1c709494bbeafd9b092c?utm_campaign=1051&utm_source=git)** | Rogers, AR, United States | On Site | Dec 01 |
-| **[Regional Finance (Regional Management Corp.)](https://www.regionalfinance.com/)** | **[Branch Operations Intern](https://jobright.ai/jobs/info/6b0f430fe67c242f77940165?utm_campaign=1051&utm_source=git)** | Columbia, SC, United States | On Site | Dec 01 |
-| ↳ | **[Branch Operations Intern](https://jobright.ai/jobs/info/6abc0dceb23c6fb2b81a4d9c?utm_campaign=1051&utm_source=git)** | Wauwatosa, WI, United States | On Site | Dec 01 |
-| **[Medtronic](https://www.medtronic.com)** | **[Intern: Customer Analytics & Digital Demand Generation](https://jobright.ai/jobs/info/6b0f5a1badb1c9c7ace6c85f?utm_campaign=1051&utm_source=git)** | Brampton, ON, Canada | On Site | Dec 01 |
-| ↳ | **[Intern: Customer Analytics & Digital Demand Generation](https://jobright.ai/jobs/info/6b0f3cceadb1c9c7ace6b6ab?utm_campaign=1051&utm_source=git)** | Brampton, ON, Canada | On Site | Dec 01 |
+| **[Regional Finance (Regional Management Corp.)](https://www.regionalfinance.com/)** | **[Branch Operations Intern](https://jobright.ai/jobs/info/6abc0dceb23c6fb2b81a4d9c?utm_campaign=1051&utm_source=git)** | Wauwatosa, WI, United States | On Site | Dec 01 |
+| ↳ | **[Branch Operations Intern](https://jobright.ai/jobs/info/6b0f430fe67c242f77940165?utm_campaign=1051&utm_source=git)** | Columbia, SC, United States | On Site | Dec 01 |
+| **[Medtronic](https://www.medtronic.com)** | **[Intern: Customer Analytics & Digital Demand Generation](https://jobright.ai/jobs/info/6b0f3cceadb1c9c7ace6b6ab?utm_campaign=1051&utm_source=git)** | Brampton, ON, Canada | On Site | Dec 01 |
+| ↳ | **[Intern: Customer Analytics & Digital Demand Generation](https://jobright.ai/jobs/info/6b0f5a1badb1c9c7ace6c85f?utm_campaign=1051&utm_source=git)** | Brampton, ON, Canada | On Site | Dec 01 |
 | **[Sporting Kansas City](http://www.sportingkc.com)** | **[Corporate Partnerships Intern - Spring 2027](https://jobright.ai/jobs/info/6b0f6308f9455b0083ac1953?utm_campaign=1051&utm_source=git)** | Kansas City, MO, United States | On Site | Dec 01 |
 | **[ICCU](https://iccu.com)** | **[Insurance Intern- Ada County Area](https://jobright.ai/jobs/info/6b0f54721878ab7c82034efb?utm_campaign=1051&utm_source=git)** | Meridian, ID, United States | Remote | Dec 01 |
 | **[Schneider Electric](https://www.se.com)** | **[Sales Operations Program Specialist Intern](https://jobright.ai/jobs/info/6b0f5436e67c242f77940e48?utm_campaign=1051&utm_source=git)** | Nashville, TN, United States | On Site | Dec 01 |
@@ -128,15 +133,15 @@ For a complete list, click the following sortable link below:
 | **[BrandSafway](https://www.brandsafway.com/)** | **[Intern, Sales](https://jobright.ai/jobs/info/6b0f2a6b3537ca63765f4950?utm_campaign=1051&utm_source=git)** | West Valley City, UT, United States | On Site | Dec 01 |
 | **[a21](https://www.teama21.com)** | **[Partnership Fulfillment Intern](https://jobright.ai/jobs/info/6b0f257f31395938f8c3dff5?utm_campaign=1051&utm_source=git)** | Houston, TX, United States | Remote | Dec 01 |
 | **[HiFi Travel](https://hifi-travel.com)** | **[Summer Business Development Intern](https://jobright.ai/jobs/info/6b0f245e1878ab7c820329a2?utm_campaign=1051&utm_source=git)** | Chicago, IL, United States | On Site | Dec 01 |
-| **[Transwestern](https://transwestern.com)** | **[Brokerage Summer Intern](https://jobright.ai/jobs/info/6b0f12b9b92357529f92089a?utm_campaign=1051&utm_source=git)** | Austin, TX, United States | On Site | Dec 01 |
-| ↳ | **[Brokerage Summer Intern](https://jobright.ai/jobs/info/6b0f127dee8438c63c018339?utm_campaign=1051&utm_source=git)** | Dallas, TX, United States | On Site | Dec 01 |
-| ↳ | **[Brokerage Summer Intern](https://jobright.ai/jobs/info/6b0f1283bfbd3c7230fb5f4c?utm_campaign=1051&utm_source=git)** | Los Angeles, CA, United States | On Site | Dec 01 |
+| **[Transwestern](https://transwestern.com)** | **[Brokerage Summer Intern](https://jobright.ai/jobs/info/6b0f1276ee8438c63c018334?utm_campaign=1051&utm_source=git)** | Phoenix, AZ, United States | On Site | Dec 01 |
 | ↳ | **[Brokerage Summer Intern](https://jobright.ai/jobs/info/6b0f12617e6652edfa94e694?utm_campaign=1051&utm_source=git)** | San Francisco, CA, United States | On Site | Dec 01 |
 | ↳ | **[Brokerage Summer Intern](https://jobright.ai/jobs/info/6b0f128c7e6652edfa94e6be?utm_campaign=1051&utm_source=git)** | Greenwood Village, CO, United States | On Site | Dec 01 |
-| ↳ | **[Brokerage Summer Intern](https://jobright.ai/jobs/info/6b0f1276ee8438c63c018334?utm_campaign=1051&utm_source=git)** | Phoenix, AZ, United States | On Site | Dec 01 |
-| ↳ | **[Brokerage Summer Intern](https://jobright.ai/jobs/info/6b0f127ebfbd3c7230fb5f40?utm_campaign=1051&utm_source=git)** | Houston, TX, United States | On Site | Dec 01 |
-| ↳ | **[Brokerage Summer Intern](https://jobright.ai/jobs/info/6b0f126ab92357529f92083a?utm_campaign=1051&utm_source=git)** | Chicago, IL, United States | On Site | Dec 01 |
 | ↳ | **[Brokerage Summer Intern](https://jobright.ai/jobs/info/6b0f129a9494bbeafd9b017c?utm_campaign=1051&utm_source=git)** | Minneapolis, MN, United States | On Site | Dec 01 |
+| ↳ | **[Brokerage Summer Intern](https://jobright.ai/jobs/info/6b0f126ab92357529f92083a?utm_campaign=1051&utm_source=git)** | Chicago, IL, United States | On Site | Dec 01 |
+| ↳ | **[Brokerage Summer Intern](https://jobright.ai/jobs/info/6b0f1283bfbd3c7230fb5f4c?utm_campaign=1051&utm_source=git)** | Los Angeles, CA, United States | On Site | Dec 01 |
+| ↳ | **[Brokerage Summer Intern](https://jobright.ai/jobs/info/6b0f12b9b92357529f92089a?utm_campaign=1051&utm_source=git)** | Austin, TX, United States | On Site | Dec 01 |
+| ↳ | **[Brokerage Summer Intern](https://jobright.ai/jobs/info/6b0f127ebfbd3c7230fb5f40?utm_campaign=1051&utm_source=git)** | Houston, TX, United States | On Site | Dec 01 |
+| ↳ | **[Brokerage Summer Intern](https://jobright.ai/jobs/info/6b0f127dee8438c63c018339?utm_campaign=1051&utm_source=git)** | Dallas, TX, United States | On Site | Dec 01 |
 | **[Enterprise Mobility](https://www.enterprisemobility.com/)** | **[Summer 2027 Sales Management Trainee Intern](https://jobright.ai/jobs/info/6a9f42b5a7ba386c5d67492e?utm_campaign=1051&utm_source=git)** | Springfield, PA, United States | On Site | Dec 01 |
 | ↳ | **[Summer 2027 Sales Management Trainee Intern - South Jersey (Philly Metro)](https://jobright.ai/jobs/info/6a9f42acf6ea002358297acf?utm_campaign=1051&utm_source=git)** | Cherry Hill, NJ, United States | On Site | Dec 01 |
 | ↳ | **[Spring 2027 Sales Management Trainee Intern](https://jobright.ai/jobs/info/6a9f42982c964816f65ef909?utm_campaign=1051&utm_source=git)** | Plymouth Meeting, PA, United States | On Site | Dec 01 |
@@ -148,13 +153,8 @@ For a complete list, click the following sortable link below:
 | **[Symbotic](https://www.symbotic.com)** | **[Intern- Buyer](https://jobright.ai/jobs/info/6af208391116f6f0a0764942?utm_campaign=1051&utm_source=git)** | Wilmington, MA, United States | On Site | Dec 01 |
 | **[Transwestern](https://transwestern.com)** | **[Commercial Real Estate Summer Intern](https://jobright.ai/jobs/info/6b0f12938da39f9dd1b95a20?utm_campaign=1051&utm_source=git)** | Miami, FL, United States | On Site | Dec 01 |
 | ↳ | **[Commercial Real Estate Summer Intern](https://jobright.ai/jobs/info/6b0f12a67e6652edfa94e6f2?utm_campaign=1051&utm_source=git)** | Washington, DC, United States | On Site | Dec 01 |
-| **[The Buckle, Inc.](http://www.buckle.com)** | **[Sales and Management Intern](https://jobright.ai/jobs/info/6a96048f9fcec54423730e4c?utm_campaign=1051&utm_source=git)** | Kennewick, WA, United States | On Site | Dec 01 |
-| ↳ | **[Sales and Management Intern](https://jobright.ai/jobs/info/6a971314455eaf6a08c1a7bc?utm_campaign=1051&utm_source=git)** | Canton, OH, United States | On Site | Dec 01 |
-| ↳ | **[Sales and Management Intern](https://jobright.ai/jobs/info/6a987761c8ed473c5c7643b5?utm_campaign=1051&utm_source=git)** | Panama City Beach, FL, United States | On Site | Dec 01 |
-| ↳ | **[Sales and Management Intern](https://jobright.ai/jobs/info/6a9717cb246d697dcee03508?utm_campaign=1051&utm_source=git)** | Fort Wayne, IN, United States | On Site | Dec 01 |
-| ↳ | **[Sales and Management Intern](https://jobright.ai/jobs/info/6a9843e7af954907d65723ea?utm_campaign=1051&utm_source=git)** | Brandon, FL, United States | On Site | Dec 01 |
-| ↳ | **[Sales and Management Intern](https://jobright.ai/jobs/info/6a921c1dd18f75674827b6d8?utm_campaign=1051&utm_source=git)** | Joplin, MO, United States | On Site | Dec 01 |
-| ↳ | **[Sales and Management Intern](https://jobright.ai/jobs/info/6a96fb9b246d697dcee025fb?utm_campaign=1051&utm_source=git)** | Lima, OH, United States | On Site | Dec 01 |
-| ↳ | **[Sales and Management Intern](https://jobright.ai/jobs/info/6a972161455eaf6a08c1adca?utm_campaign=1051&utm_source=git)** | Kalispell, MT, United States | On Site | Dec 01 |
-| ↳ | **[Sales and Management Intern](https://jobright.ai/jobs/info/6a970a1ef5337b2cf731fac3?utm_campaign=1051&utm_source=git)** | Vienna, WV, United States | On Site | Dec 01 |
+| **[The Buckle, Inc.](http://www.buckle.com)** | **[Sales and Management Intern](https://jobright.ai/jobs/info/6a984048af954907d65722a7?utm_campaign=1051&utm_source=git)** | Daytona Beach, FL, United States | On Site | Dec 01 |
+| ↳ | **[Sales and Management Intern](https://jobright.ai/jobs/info/6a9837d5af954907d6571f95?utm_campaign=1051&utm_source=git)** | Mason City, IA, United States | On Site | Dec 01 |
+| ↳ | **[Sales and Management Intern](https://jobright.ai/jobs/info/6a971306f5337b2cf731fd6c?utm_campaign=1051&utm_source=git)** | Bloomington, IN, United States | On Site | Dec 01 |
+| ↳ | **[Sales and Management Intern](https://jobright.ai/jobs/info/6a96f480d13b4819f39ddea0?utm_campaign=1051&utm_source=git)** | Columbia, SC, United States | On Site | Dec 01 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
