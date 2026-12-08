@@ -57,6 +57,8 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Electro](https://electrogum.com)** | **[Athlete Partnerships Business Development Intern](https://jobright.ai/jobs/info/6b1825d337079c74d558a7e7?utm_campaign=1051&utm_source=git)** | New Jersey, United States | Remote | Dec 08 |
+| **[Tom James Company](http://www.tomjames.com)** | **[Semester Sales Internship - Georgia Southern University](https://jobright.ai/jobs/info/6adf4fa35dc7953215a3dcea?utm_campaign=1051&utm_source=git)** | Statesboro, GA, United States | Hybrid | Dec 08 |
 | **[Sammons Financial Group Companies](https://www.sammonsfinancialgroup.com)** | **[Business Development Operations SIG Intern (Summer 2027)](https://jobright.ai/jobs/info/6b1819c9d3076a5cf9a9f737?utm_campaign=1051&utm_source=git)** | West Des Moines, IA, United States | On Site | Dec 08 |
 | **[North Carolina Department of Agriculture and Consumer Services](http://ncagr.gov)** | **[Veteran Intern (Departmental Technician)- Business Development](https://jobright.ai/jobs/info/6b1814ed75229156218a0d15?utm_campaign=1051&utm_source=git)** | Lansing, MI, United States | Hybrid | Dec 08 |
 | **[Ilitch Companies](https://www.ilitchholdings.com)** | **[Franchise Sales Intern](https://jobright.ai/jobs/info/6afb7acbb2e06df257974b14?utm_campaign=1051&utm_source=git)** | Detroit, MI, United States | Hybrid | Dec 08 |
@@ -64,10 +66,10 @@ For a complete list, click the following sortable link below:
 | **[Vantage Marketing Canada](vantagemarketingcanada.com)** | **[Sales Internship](https://jobright.ai/jobs/info/6b1809b437079c74d5589abc?utm_campaign=1051&utm_source=git)** | Windsor, ON, Canada | On Site | Dec 08 |
 | **[Saputo Inc.](http://www.saputo.com/)** | **[Intern, Derivates Product Sales](https://jobright.ai/jobs/info/6afb787cc2bd7db01b881e3d?utm_campaign=1051&utm_source=git)** | Saint-Laurent, QC, Canada | On Site | Dec 08 |
 | **[CHS Inc.](https://www.chsinc.com)** | **[Agronomy Sales Intern](https://jobright.ai/jobs/info/6aa42f4ff7baf881567cda86?utm_campaign=1051&utm_source=git)** | Dixon, Nebraska, United States | On Site | Dec 08 |
-| ↳ | **[Sales Intern Job Details / CHS, Inc.](https://jobright.ai/jobs/info/6b0a2465dd884ad2cc58f5cc?utm_campaign=1051&utm_source=git)** | Selby, SD, United States | On Site | Dec 08 |
 | ↳ | **[Sales Intern](https://jobright.ai/jobs/info/6aa3e6faf3aa936e2cdae8f0?utm_campaign=1051&utm_source=git)** | Selby, SD, United States | On Site | Dec 08 |
+| ↳ | **[Sales Intern Job Details / CHS, Inc.](https://jobright.ai/jobs/info/6aeb99aa765815f7d746207a?utm_campaign=1051&utm_source=git)** | Selby, SD, United States | On Site | Dec 08 |
 | **[Minth North America, Inc.](http://www.minthgroup.com/en/)** | **[Sales Intern](https://jobright.ai/jobs/info/6afb7e0206c0aac84dd962f6?utm_campaign=1051&utm_source=git)** | Wixom, MI, United States | On Site | Dec 08 |
-| **[CHS Inc.](https://www.chsinc.com)** | **[Outside Sales Specialist Intern Job Details / CHS, Inc.](https://jobright.ai/jobs/info/6adc37c55dc7953215a3645c?utm_campaign=1051&utm_source=git)** | Inver Grove Heights, MN, United States | On Site | Dec 08 |
+| **[CHS Inc.](https://www.chsinc.com)** | **[Outside Sales Specialist Intern Job Details / CHS, Inc.](https://jobright.ai/jobs/info/6ab0b678de327d3e210d84d3?utm_campaign=1051&utm_source=git)** | Inver Grove Heights, MN, United States | On Site | Dec 08 |
 | ↳ | **[Outside Sales Specialist Intern](https://jobright.ai/jobs/info/6aa4d11f654b2a9424cf16ce?utm_campaign=1051&utm_source=git)** | Inver Grove Heights, MN, United States | On Site | Dec 08 |
 | **[Whirlpool Corporation](https://www.whirlpoolcorp.com/)** | **[Real Whirled Sales Development Program Intern, May 2027](https://jobright.ai/jobs/info/6a887053e8b6601d12906b56?utm_campaign=1051&utm_source=git)** | Benton Harbor, MI, United States | On Site | Dec 08 |
 | **[Trinity Property Consultants](https://www.trinity-pm.com)** | **[Real Estate Management Intern - Midland, TX](https://jobright.ai/jobs/info/6afb7edeb2e06df257974cfb?utm_campaign=1051&utm_source=git)** | Midland, TX, United States | On Site | Dec 08 |
@@ -75,26 +77,26 @@ For a complete list, click the following sortable link below:
 | **[RBC](https://www.rbc.com)** | **[Relationship Manager Intern, Commercial Financial Services](https://jobright.ai/jobs/info/6adf82a95dc7953215a3f95d?utm_campaign=1051&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 08 |
 | **[PTC](https://www.ptc.com/en)** | **[Sales Intern (Summer 2027)](https://jobright.ai/jobs/info/6adf9bf9065c4e77efaf97e0?utm_campaign=1051&utm_source=git)** | Boston, MA, United States | On Site | Dec 08 |
 | **[Marcus & Millichap](http://www.marcusmillichap.com)** | **[Denver Commercial Real Estate Investment Sales Intern](https://jobright.ai/jobs/info/6ac353b9372c01f6cd730c8f?utm_campaign=1051&utm_source=git)** | Denver, CO, United States | On Site | Dec 08 |
-| **[CHS Inc.](https://www.chsinc.com)** | **[Agronomy Sales Intern Job Details / CHS, Inc.](https://jobright.ai/jobs/info/6ab126e2191d8c340dbd9053?utm_campaign=1051&utm_source=git)** | Lynden, WA, United States | On Site | Dec 08 |
-| ↳ | **[Sales Intern Job Details / CHS, Inc.](https://jobright.ai/jobs/info/6b0a242caaf0c31c7c9711a1?utm_campaign=1051&utm_source=git)** | Saint Hilaire, MN, United States | On Site | Dec 08 |
-| ↳ | **[Agronomy Sales Intern Job Details / CHS, Inc.](https://jobright.ai/jobs/info/6ab126c5f9692ca98b047f12?utm_campaign=1051&utm_source=git)** | Bridgewater, SD, United States | On Site | Dec 08 |
-| ↳ | **[Agronomy Sales/Operations Intern Job Details / CHS, Inc.](https://jobright.ai/jobs/info/6adc37680a4cc7090f976887?utm_campaign=1051&utm_source=git)** | Valley City, ND, United States | On Site | Dec 08 |
-| ↳ | **[Agronomy Sales Intern](https://jobright.ai/jobs/info/6aa37d3d83233ca167c8af43?utm_campaign=1051&utm_source=git)** | Mitchell, SD, United States | On Site | Dec 08 |
-| ↳ | **[Sales Intern Job Details / CHS, Inc.](https://jobright.ai/jobs/info/6aab380440807b73bd39471d?utm_campaign=1051&utm_source=git)** | Kalispell, MT, United States | On Site | Dec 08 |
-| ↳ | **[Sales Intern Job Details / CHS, Inc.](https://jobright.ai/jobs/info/6adc379c46a8cabdc1ff68ee?utm_campaign=1051&utm_source=git)** | Miles City, MT, United States | On Site | Dec 08 |
-| ↳ | **[Sales Intern Job Details / CHS, Inc.](https://jobright.ai/jobs/info/6ab0b676de327d3e210d84d1?utm_campaign=1051&utm_source=git)** | Elgin, ND, United States | On Site | Dec 08 |
+| **[CHS Inc.](https://www.chsinc.com)** | **[Sales Intern Job Details / CHS, Inc.](https://jobright.ai/jobs/info/6b0a2428aaf0c31c7c97119f?utm_campaign=1051&utm_source=git)** | Miles City, MT, United States | On Site | Dec 08 |
+| ↳ | **[Agronomy Sales Intern Job Details / CHS, Inc.](https://jobright.ai/jobs/info/6b0a24350dcf7f64923b654a?utm_campaign=1051&utm_source=git)** | Bridgewater, SD, United States | On Site | Dec 08 |
 | ↳ | **[Agronomy Sales Intern Job Details / CHS, Inc.](https://jobright.ai/jobs/info/6b0a24335f0c27a3a3cedeb9?utm_campaign=1051&utm_source=git)** | Ethan, SD, United States | On Site | Dec 08 |
+| ↳ | **[Agronomy Sales Intern Job Details / CHS, Inc.](https://jobright.ai/jobs/info/6ab126e2191d8c340dbd9053?utm_campaign=1051&utm_source=git)** | Lynden, WA, United States | On Site | Dec 08 |
+| ↳ | **[Agronomy Sales/Operations Intern Job Details / CHS, Inc.](https://jobright.ai/jobs/info/6adc37680a4cc7090f976887?utm_campaign=1051&utm_source=git)** | Valley City, ND, United States | On Site | Dec 08 |
+| ↳ | **[Sales Intern Job Details / CHS, Inc.](https://jobright.ai/jobs/info/6b0a2413aaf0c31c7c971194?utm_campaign=1051&utm_source=git)** | Kalispell, MT, United States | On Site | Dec 08 |
+| ↳ | **[Agronomy Sales Intern Job Details / CHS, Inc.](https://jobright.ai/jobs/info/6b0a244c5f0c27a3a3cedec6?utm_campaign=1051&utm_source=git)** | Mitchell, SD, United States | On Site | Dec 08 |
+| ↳ | **[Agronomy Sales Intern Job Details / CHS, Inc.](https://jobright.ai/jobs/info/6ab0b639d3af3856cd99355b?utm_campaign=1051&utm_source=git)** | Holdrege, NE, United States | On Site | Dec 08 |
+| ↳ | **[Sales Intern](https://jobright.ai/jobs/info/6b019d440ae14188d58c46c4?utm_campaign=1051&utm_source=git)** | Kalispell, MT, United States | On Site | Dec 08 |
+| ↳ | **[Sales Intern Job Details / CHS, Inc.](https://jobright.ai/jobs/info/6b0a242caaf0c31c7c9711a1?utm_campaign=1051&utm_source=git)** | Saint Hilaire, MN, United States | On Site | Dec 08 |
+| ↳ | **[Sales Intern Job Details / CHS, Inc.](https://jobright.ai/jobs/info/6ab0b676de327d3e210d84d1?utm_campaign=1051&utm_source=git)** | Elgin, ND, United States | On Site | Dec 08 |
+| ↳ | **[Sales Intern](https://jobright.ai/jobs/info/6b01aacf0ae14188d58c480e?utm_campaign=1051&utm_source=git)** | Elgin, North Dakota, United States | On Site | Dec 08 |
+| ↳ | **[Agronomy Sales Intern](https://jobright.ai/jobs/info/6aa37d3d83233ca167c8af43?utm_campaign=1051&utm_source=git)** | Mitchell, SD, United States | On Site | Dec 08 |
+| ↳ | **[Sales Intern](https://jobright.ai/jobs/info/6b0057a0e0dc961959280285?utm_campaign=1051&utm_source=git)** | Saint Hilaire, MN, United States | On Site | Dec 08 |
+| ↳ | **[Agronomy Sales Intern Job Details / CHS, Inc.](https://jobright.ai/jobs/info/6ab126d923005eee35458c4f?utm_campaign=1051&utm_source=git)** | Dixon, NE, United States | On Site | Dec 08 |
+| ↳ | **[Agronomy Sales/Operations Intern Job Details / CHS, Inc.](https://jobright.ai/jobs/info/6ab2b0b3326574570a0027fb?utm_campaign=1051&utm_source=git)** | Gwinner, ND, United States | On Site | Dec 08 |
+| ↳ | **[Sales Intern](https://jobright.ai/jobs/info/6b00579e3a9a0230ab02679b?utm_campaign=1051&utm_source=git)** | Lemmon, SD, United States | On Site | Dec 08 |
 | ↳ | **[Sales Intern Job Details / CHS, Inc.](https://jobright.ai/jobs/info/6b0a24315f0c27a3a3cedeb8?utm_campaign=1051&utm_source=git)** | Lemmon, SD, United States | On Site | Dec 08 |
 | ↳ | **[Agronomy Sales Intern](https://jobright.ai/jobs/info/6afaee1a484fef921e0467b2?utm_campaign=1051&utm_source=git)** | Lynden, WA, United States | On Site | Dec 08 |
 | ↳ | **[Sales Intern](https://jobright.ai/jobs/info/6b00579c46419e65476b345e?utm_campaign=1051&utm_source=git)** | Miles City, MT, United States | On Site | Dec 08 |
-| ↳ | **[Sales Intern](https://jobright.ai/jobs/info/6b0057a0e0dc961959280285?utm_campaign=1051&utm_source=git)** | Saint Hilaire, MN, United States | On Site | Dec 08 |
-| ↳ | **[Sales Intern](https://jobright.ai/jobs/info/6b019d440ae14188d58c46c4?utm_campaign=1051&utm_source=git)** | Kalispell, MT, United States | On Site | Dec 08 |
-| ↳ | **[Sales Intern](https://jobright.ai/jobs/info/6b00579e3a9a0230ab02679b?utm_campaign=1051&utm_source=git)** | Lemmon, SD, United States | On Site | Dec 08 |
-| ↳ | **[Agronomy Sales Intern Job Details / CHS, Inc.](https://jobright.ai/jobs/info/6b0a244c5f0c27a3a3cedec6?utm_campaign=1051&utm_source=git)** | Mitchell, SD, United States | On Site | Dec 08 |
-| ↳ | **[Agronomy Sales Intern Job Details / CHS, Inc.](https://jobright.ai/jobs/info/6ab0b639d3af3856cd99355b?utm_campaign=1051&utm_source=git)** | Holdrege, NE, United States | On Site | Dec 08 |
-| ↳ | **[Agronomy Sales Intern Job Details / CHS, Inc.](https://jobright.ai/jobs/info/6ab126d923005eee35458c4f?utm_campaign=1051&utm_source=git)** | Dixon, NE, United States | On Site | Dec 08 |
-| ↳ | **[Agronomy Sales/Operations Intern Job Details / CHS, Inc.](https://jobright.ai/jobs/info/6ab2b0b3326574570a0027fb?utm_campaign=1051&utm_source=git)** | Gwinner, ND, United States | On Site | Dec 08 |
-| ↳ | **[Sales Intern](https://jobright.ai/jobs/info/6b01aacf0ae14188d58c480e?utm_campaign=1051&utm_source=git)** | Elgin, North Dakota, United States | On Site | Dec 08 |
 | **[Marcus & Millichap](http://www.marcusmillichap.com)** | **[Orlando Commercial Real Estate Investment Sales Intern](https://jobright.ai/jobs/info/6ac334e4064da25272e0df4f?utm_campaign=1051&utm_source=git)** | Orlando, FL, United States | On Site | Dec 08 |
 | ↳ | **[Orange County (Irvine) Commercial Real Estate Investment Sales Intern](https://jobright.ai/jobs/info/6ac353b28ff3fb9b3bc80e03?utm_campaign=1051&utm_source=git)** | Irvine, CA, United States | On Site | Dec 08 |
 | **[Vertiv](https://www.Vertiv.com)** | **[Services Sales Intern (Summer 2027)](https://jobright.ai/jobs/info/6a88ac03cde3717f9e9b67c0?utm_campaign=1051&utm_source=git)** | Westerville, OH, United States | On Site | Dec 08 |
@@ -108,8 +110,8 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Charleston Commercial Real Estate Investment Sales Intern](https://jobright.ai/jobs/info/6ac334e5d9621c5b2839c6a1?utm_campaign=1051&utm_source=git)** | Charleston, SC, United States | On Site | Dec 08 |
 | **[Trinity Property Consultants](https://www.trinity-pm.com)** | **[Real Estate Management Intern - Louisville, KY](https://jobright.ai/jobs/info/6afb7edd06c0aac84dd96388?utm_campaign=1051&utm_source=git)** | Louisville, KY, United States | On Site | Dec 08 |
 | **[Marcus & Millichap](http://www.marcusmillichap.com)** | **[Nashville Commercial Real Estate Investment Sales Intern](https://jobright.ai/jobs/info/6ac334e44ac55253f5d6db2b?utm_campaign=1051&utm_source=git)** | Nashville, TN, United States | On Site | Dec 08 |
-| ↳ | **[Fort Lauderdale Commercial Real Estate Investment Sales Intern](https://jobright.ai/jobs/info/6ac334e2d9621c5b2839c69e?utm_campaign=1051&utm_source=git)** | Fort Lauderdale, FL, United States | On Site | Dec 08 |
 | ↳ | **[South Bay (El Segundo) Commercial Real Estate Investment Sales Intern](https://jobright.ai/jobs/info/6ac353b2d9621c5b2839c7d7?utm_campaign=1051&utm_source=git)** | El Segundo, CA, United States | On Site | Dec 08 |
+| ↳ | **[Fort Lauderdale Commercial Real Estate Investment Sales Intern](https://jobright.ai/jobs/info/6ac334e2d9621c5b2839c69e?utm_campaign=1051&utm_source=git)** | Fort Lauderdale, FL, United States | On Site | Dec 08 |
 | ↳ | **[Miami Commercial Real Estate Investment Sales Intern](https://jobright.ai/jobs/info/6ac334e38ff3fb9b3bc80c92?utm_campaign=1051&utm_source=git)** | Miami, FL, United States | On Site | Dec 08 |
 | **[Trinity Property Consultants](https://www.trinity-pm.com)** | **[Real Estate Management Intern - Durham, NC](https://jobright.ai/jobs/info/6afb7edfbe8589f0b74be69d?utm_campaign=1051&utm_source=git)** | Durham, NC, United States | On Site | Dec 08 |
 | **[Enterprise Mobility](http://www.enterpriseholdings.com)** | **[Spring 2027 Sales Management Trainee Intern - Williamsport](https://jobright.ai/jobs/info/6a95bd529fcec5442372ec44?utm_campaign=1051&utm_source=git)** | Williamsport, PA, United States | On Site | Dec 08 |
@@ -155,6 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Steel Dynamics, Inc](http://steeldynamics.com)** | **[Sales Engineering Internship](https://jobright.ai/jobs/info/6b174d6bd3076a5cf9a9b8a6?utm_campaign=1051&utm_source=git)** | Salem, VA, United States | On Site | Dec 07 |
 | **[Strive Solutions](strive-solutions.org)** | **[Revenue Growth Management Intern](https://jobright.ai/jobs/info/6b177194d3076a5cf9a9c737?utm_campaign=1051&utm_source=git)** | Chicago, IL, United States | On Site | Dec 07 |
 | **[Nestlé](https://www.nestle.com)** | **[2027 Sales Internship Program Job Details / Nestle Operational Services Worldwide SA](https://jobright.ai/jobs/info/6afd6996af5227454a93ce7d?utm_campaign=1051&utm_source=git)** | Arlington, VA, United States | On Site | Dec 07 |
-| ↳ | **[2027 Sales Internship Program](https://jobright.ai/jobs/info/6aeb9e6765311d97105ba7eb?utm_campaign=1051&utm_source=git)** | Arlington, VA, United States | On Site | Dec 07 |
-| **[VIRTUALSALES](https://www.linkedin.com/company/106884819)** | **[Sales Intern](https://jobright.ai/jobs/info/6b1768b9de7588c096cb2b14?utm_campaign=1051&utm_source=git)** | United States | Remote | Dec 07 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
