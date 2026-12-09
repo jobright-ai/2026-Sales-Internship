@@ -57,12 +57,13 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
-| **[Schindler Elevator Corporation (U.S.)](http://www.schindler.com/)** | **[Construction Sales Intern Job Details / Schindler Group](https://jobright.ai/jobs/info/6b0e5058fdad843b97fdc772?utm_campaign=1051&utm_source=git)** | Sacramento, CA, United States | On Site | Dec 08 |
+| **[Honeymoon](https://wearehoneymoon.com/)** | **[Account Intern](https://jobright.ai/jobs/info/6b1082ca2359c0f0a54ec795?utm_campaign=1051&utm_source=git)** | Oklahoma City, OK, United States | On Site | Dec 08 |
+| **[Schindler Elevator Corporation (U.S.)](http://www.schindler.com/)** | **[Construction Sales Intern](https://jobright.ai/jobs/info/6b0de01639539c788e6dcf9d?utm_campaign=1051&utm_source=git)** | Seattle, WA, United States | On Site | Dec 08 |
 | ↳ | **[Construction Sales Intern](https://jobright.ai/jobs/info/6b0ddfcc4ecd54c2a7ecbbb3?utm_campaign=1051&utm_source=git)** | Sacramento, CA, United States | On Site | Dec 08 |
+| ↳ | **[Construction Sales Intern Job Details / Schindler Group](https://jobright.ai/jobs/info/6b0e5058fdad843b97fdc772?utm_campaign=1051&utm_source=git)** | Sacramento, CA, United States | On Site | Dec 08 |
 | ↳ | **[Construction Sales Intern Job Details / Schindler Group](https://jobright.ai/jobs/info/6b0e50557e6652edfa949f3a?utm_campaign=1051&utm_source=git)** | Seattle, WA, United States | On Site | Dec 08 |
-| ↳ | **[Construction Sales Intern](https://jobright.ai/jobs/info/6b0de01639539c788e6dcf9d?utm_campaign=1051&utm_source=git)** | Seattle, WA, United States | On Site | Dec 08 |
-| ↳ | **[Account Manager Support Intern Job Details / Schindler Group](https://jobright.ai/jobs/info/6b0e50818da39f9dd1b9135d?utm_campaign=1051&utm_source=git)** | San Francisco, CA, United States | On Site | Dec 08 |
 | ↳ | **[Account Manager Support Intern Job Details / Schindler Group](https://jobright.ai/jobs/info/6b0e504b8da39f9dd1b91353?utm_campaign=1051&utm_source=git)** | Sacramento, CA, United States | On Site | Dec 08 |
+| ↳ | **[Account Manager Support Intern Job Details / Schindler Group](https://jobright.ai/jobs/info/6b0e50818da39f9dd1b9135d?utm_campaign=1051&utm_source=git)** | San Francisco, CA, United States | On Site | Dec 08 |
 | **[Sonoco](https://www.sonoco.com/)** | **[Intern - Sales](https://jobright.ai/jobs/info/6b0e200cec821a4c6c714ecf?utm_campaign=1051&utm_source=git)** | Hartsville, SC, United States | On Site | Dec 08 |
 | **[Grainger](https://www.grainger.com)** | **[Sales Support Operations Intern - Summer 2027](https://jobright.ai/jobs/info/6b18a4309ba6f7c1231d7268?utm_campaign=1051&utm_source=git)** | Green Bay, WI, United States | Hybrid | Dec 08 |
 | **[Flickmatch](https://flickmatch.io)** | **[Sports Operations & Partnerships Intern](https://jobright.ai/jobs/info/6b18a171cba916cb1a639179?utm_campaign=1051&utm_source=git)** | San Francisco Bay Area, United States | Hybrid | Dec 08 |
@@ -85,38 +86,38 @@ For a complete list, click the following sortable link below:
 | **[University of Michigan](https://umich.edu)** | **[Procurement Services Intern](https://jobright.ai/jobs/info/6b1889649ba6f7c1231d643d?utm_campaign=1051&utm_source=git)** | Ann Arbor, MI, United States | On Site | Dec 08 |
 | **[Father Bill's & MainSpring](https://helpfbms.org/)** | **[Development Intern- Corporate & Foundation Relations](https://jobright.ai/jobs/info/6b18894e9ba6f7c1231d6426?utm_campaign=1051&utm_source=git)** | Brockton, MA, United States | On Site | Dec 08 |
 | **[Hightower](https://hightoweraccess.com)** | **[Internship - 2/13 Strategic Partners](https://jobright.ai/jobs/info/6b187d066e492f1d10aaa06e?utm_campaign=1051&utm_source=git)** | Wayne, PA, United States | On Site | Dec 08 |
-| **[United Rentals](http://www.unitedrentals.com)** | **[Sales Intern (Paid)](https://jobright.ai/jobs/info/6b10969cfb61782b6f9d0eef?utm_campaign=1051&utm_source=git)** | Earth City, MO, United States | On Site | Dec 08 |
-| ↳ | **[Sales Intern (Paid)](https://jobright.ai/jobs/info/6b144a5519a2251d9057fe53?utm_campaign=1051&utm_source=git)** | South Plainfield, NJ, United States | On Site | Dec 08 |
-| ↳ | **[Sales Intern (Paid)](https://jobright.ai/jobs/info/6b10968efb61782b6f9d0ede?utm_campaign=1051&utm_source=git)** | Romulus, MI, United States | On Site | Dec 08 |
-| ↳ | **[Sales Intern (Paid)](https://jobright.ai/jobs/info/6af74a7bc7349029d70941c1?utm_campaign=1051&utm_source=git)** | Abilene, TX, United States | On Site | Dec 08 |
-| ↳ | **[Sales Intern (Paid)](https://jobright.ai/jobs/info/6ad69daf54bbabbab06fa19e?utm_campaign=1051&utm_source=git)** | Indianapolis, IN, United States | On Site | Dec 08 |
-| ↳ | **[Sales Intern (Paid)](https://jobright.ai/jobs/info/6b136e2c19a2251d9057d605?utm_campaign=1051&utm_source=git)** | Herndon, VA, United States | On Site | Dec 08 |
-| ↳ | **[Sales Intern (Paid)](https://jobright.ai/jobs/info/6b174a24de7588c096cb1d4b?utm_campaign=1051&utm_source=git)** | Baltimore, MD, United States | On Site | Dec 08 |
-| ↳ | **[Sales Intern (Paid)](https://jobright.ai/jobs/info/6b1096528ada6a6f3d8d9161?utm_campaign=1051&utm_source=git)** | Kansas City, MO, United States | On Site | Dec 08 |
-| ↳ | **[Sales Intern (Paid)](https://jobright.ai/jobs/info/6b109644a32d5866a7ba83af?utm_campaign=1051&utm_source=git)** | Belton, MO, United States | On Site | Dec 08 |
-| ↳ | **[Sales Intern (Paid)](https://jobright.ai/jobs/info/6b18727ea54f2b9c74e67b36?utm_campaign=1051&utm_source=git)** | Valley Cottage, NY, United States | On Site | Dec 08 |
-| ↳ | **[Sales Intern (Paid)](https://jobright.ai/jobs/info/6af89f9434e2d29dcb755d55?utm_campaign=1051&utm_source=git)** | New Orleans, LA, United States | On Site | Dec 08 |
-| ↳ | **[Sales Intern (Paid)](https://jobright.ai/jobs/info/6b14052f19a2251d9057f1da?utm_campaign=1051&utm_source=git)** | Wichita, KS, United States | On Site | Dec 08 |
-| ↳ | **[Sales Intern (Paid)](https://jobright.ai/jobs/info/6af24f8c1116f6f0a076873f?utm_campaign=1051&utm_source=git)** | Pensacola, FL, United States | On Site | Dec 08 |
-| ↳ | **[Sales Intern (Paid)](https://jobright.ai/jobs/info/6af24f901116f6f0a0768742?utm_campaign=1051&utm_source=git)** | Flowood, MS, United States | On Site | Dec 08 |
-| ↳ | **[Sales Intern (Paid)](https://jobright.ai/jobs/info/6af1e28b905985ccaa40671d?utm_campaign=1051&utm_source=git)** | Carrollton, GA, United States | On Site | Dec 08 |
-| ↳ | **[Sales Intern (Paid)](https://jobright.ai/jobs/info/6af219c70cb834dad9323068?utm_campaign=1051&utm_source=git)** | Hattiesburg, MS, United States | On Site | Dec 08 |
-| ↳ | **[Sales Intern (Paid)](https://jobright.ai/jobs/info/6b14053294d171c12f0e3b4b?utm_campaign=1051&utm_source=git)** | Bohemia, NY, United States | On Site | Dec 08 |
-| ↳ | **[Sales Intern (Paid)](https://jobright.ai/jobs/info/6af1e2a30cb834dad9320df8?utm_campaign=1051&utm_source=git)** | Orlando, FL, United States | On Site | Dec 08 |
-| ↳ | **[Sales Intern (Paid)](https://jobright.ai/jobs/info/6af21a8e1116f6f0a07657f3?utm_campaign=1051&utm_source=git)** | Starkville, MS, United States | On Site | Dec 08 |
-| ↳ | **[Sales Intern (Paid)](https://jobright.ai/jobs/info/6b10966b8ada6a6f3d8d9178?utm_campaign=1051&utm_source=git)** | Perrysburg, OH, United States | On Site | Dec 08 |
-| ↳ | **[Sales Intern (Paid)](https://jobright.ai/jobs/info/6afb7039b2e06df257974492?utm_campaign=1051&utm_source=git)** | Auburn, AL, United States | On Site | Dec 08 |
-| ↳ | **[Sales Intern (Paid)](https://jobright.ai/jobs/info/6b1872becba916cb1a6379ee?utm_campaign=1051&utm_source=git)** | Olathe, KS, United States | On Site | Dec 08 |
-| ↳ | **[Sales Intern (Paid)](https://jobright.ai/jobs/info/6afb7034b2e06df257974486?utm_campaign=1051&utm_source=git)** | Tuscaloosa, AL, United States | On Site | Dec 08 |
-| ↳ | **[Sales Intern (Paid)](https://jobright.ai/jobs/info/6b10965cff5c11daedfe4291?utm_campaign=1051&utm_source=git)** | Grand Rapids, MI, United States | On Site | Dec 08 |
+| **[United Rentals](http://www.unitedrentals.com)** | **[Sales Intern (Paid)](https://jobright.ai/jobs/info/6af1e28d8cbcfef4a59d6271?utm_campaign=1051&utm_source=git)** | West Palm Beach, FL, United States | On Site | Dec 08 |
 | ↳ | **[Sales Intern (Paid)](https://jobright.ai/jobs/info/6af783e8d0eefb7d11b8d5bb?utm_campaign=1051&utm_source=git)** | San Marcos, TX, United States | On Site | Dec 08 |
-| ↳ | **[Sales Intern (Paid)](https://jobright.ai/jobs/info/6af24f90905985ccaa40bc91?utm_campaign=1051&utm_source=git)** | Mobile, AL, United States | On Site | Dec 08 |
-| ↳ | **[Sales Intern (Paid)](https://jobright.ai/jobs/info/6af1e28d8cbcfef4a59d6271?utm_campaign=1051&utm_source=git)** | West Palm Beach, FL, United States | On Site | Dec 08 |
-| ↳ | **[Sales Intern (Paid)](https://jobright.ai/jobs/info/6a761f93a26ccc369f833d50?utm_campaign=1051&utm_source=git)** | Broussard, LA, United States | On Site | Dec 08 |
-| ↳ | **[Sales Intern (Paid)](https://jobright.ai/jobs/info/6af1e28b62fb9f5fcd891972?utm_campaign=1051&utm_source=git)** | Knoxville, TN, United States | On Site | Dec 08 |
-| ↳ | **[Sales Intern (Paid)](https://jobright.ai/jobs/info/6b136e35de6c72603b512368?utm_campaign=1051&utm_source=git)** | Bladensburg, MD, United States | On Site | Dec 08 |
-| ↳ | **[Sales Intern (Paid)](https://jobright.ai/jobs/info/6b183925cba916cb1a634dd2?utm_campaign=1051&utm_source=git)** | Baltimore, MD, United States | On Site | Dec 08 |
+| ↳ | **[Sales Intern (Paid)](https://jobright.ai/jobs/info/6af219c70cb834dad9323068?utm_campaign=1051&utm_source=git)** | Hattiesburg, MS, United States | On Site | Dec 08 |
+| ↳ | **[Sales Intern (Paid)](https://jobright.ai/jobs/info/6b10966b8ada6a6f3d8d9178?utm_campaign=1051&utm_source=git)** | Perrysburg, OH, United States | On Site | Dec 08 |
+| ↳ | **[Sales Intern (Paid)](https://jobright.ai/jobs/info/6af89f9434e2d29dcb755d55?utm_campaign=1051&utm_source=git)** | New Orleans, LA, United States | On Site | Dec 08 |
 | ↳ | **[Sales Intern (Paid)](https://jobright.ai/jobs/info/6af783e0e3d8d612bf424558?utm_campaign=1051&utm_source=git)** | San Antonio, TX, United States | On Site | Dec 08 |
+| ↳ | **[Sales Intern (Paid)](https://jobright.ai/jobs/info/6af1e28b62fb9f5fcd891972?utm_campaign=1051&utm_source=git)** | Knoxville, TN, United States | On Site | Dec 08 |
+| ↳ | **[Sales Intern (Paid)](https://jobright.ai/jobs/info/6b10969cfb61782b6f9d0eef?utm_campaign=1051&utm_source=git)** | Earth City, MO, United States | On Site | Dec 08 |
+| ↳ | **[Sales Intern (Paid)](https://jobright.ai/jobs/info/6b10965cff5c11daedfe4291?utm_campaign=1051&utm_source=git)** | Grand Rapids, MI, United States | On Site | Dec 08 |
+| ↳ | **[Sales Intern (Paid)](https://jobright.ai/jobs/info/6af24f90905985ccaa40bc91?utm_campaign=1051&utm_source=git)** | Mobile, AL, United States | On Site | Dec 08 |
+| ↳ | **[Sales Intern (Paid)](https://jobright.ai/jobs/info/6af24f8c1116f6f0a076873f?utm_campaign=1051&utm_source=git)** | Pensacola, FL, United States | On Site | Dec 08 |
+| ↳ | **[Sales Intern (Paid)](https://jobright.ai/jobs/info/6b14053294d171c12f0e3b4b?utm_campaign=1051&utm_source=git)** | Bohemia, NY, United States | On Site | Dec 08 |
+| ↳ | **[Sales Intern (Paid)](https://jobright.ai/jobs/info/6a761f93a26ccc369f833d50?utm_campaign=1051&utm_source=git)** | Broussard, LA, United States | On Site | Dec 08 |
+| ↳ | **[Sales Intern (Paid)](https://jobright.ai/jobs/info/6ad69daf54bbabbab06fa19e?utm_campaign=1051&utm_source=git)** | Indianapolis, IN, United States | On Site | Dec 08 |
+| ↳ | **[Sales Intern (Paid)](https://jobright.ai/jobs/info/6b136e35de6c72603b512368?utm_campaign=1051&utm_source=git)** | Bladensburg, MD, United States | On Site | Dec 08 |
+| ↳ | **[Sales Intern (Paid)](https://jobright.ai/jobs/info/6af1e2a30cb834dad9320df8?utm_campaign=1051&utm_source=git)** | Orlando, FL, United States | On Site | Dec 08 |
+| ↳ | **[Sales Intern (Paid)](https://jobright.ai/jobs/info/6af74a7bc7349029d70941c1?utm_campaign=1051&utm_source=git)** | Abilene, TX, United States | On Site | Dec 08 |
+| ↳ | **[Sales Intern (Paid)](https://jobright.ai/jobs/info/6b1872becba916cb1a6379ee?utm_campaign=1051&utm_source=git)** | Olathe, KS, United States | On Site | Dec 08 |
+| ↳ | **[Sales Intern (Paid)](https://jobright.ai/jobs/info/6b183925cba916cb1a634dd2?utm_campaign=1051&utm_source=git)** | Baltimore, MD, United States | On Site | Dec 08 |
+| ↳ | **[Sales Intern (Paid)](https://jobright.ai/jobs/info/6afb7039b2e06df257974492?utm_campaign=1051&utm_source=git)** | Auburn, AL, United States | On Site | Dec 08 |
+| ↳ | **[Sales Intern (Paid)](https://jobright.ai/jobs/info/6b18727ea54f2b9c74e67b36?utm_campaign=1051&utm_source=git)** | Valley Cottage, NY, United States | On Site | Dec 08 |
+| ↳ | **[Sales Intern (Paid)](https://jobright.ai/jobs/info/6afb7034b2e06df257974486?utm_campaign=1051&utm_source=git)** | Tuscaloosa, AL, United States | On Site | Dec 08 |
+| ↳ | **[Sales Intern (Paid)](https://jobright.ai/jobs/info/6b109644a32d5866a7ba83af?utm_campaign=1051&utm_source=git)** | Belton, MO, United States | On Site | Dec 08 |
+| ↳ | **[Sales Intern (Paid)](https://jobright.ai/jobs/info/6b14052f19a2251d9057f1da?utm_campaign=1051&utm_source=git)** | Wichita, KS, United States | On Site | Dec 08 |
+| ↳ | **[Sales Intern (Paid)](https://jobright.ai/jobs/info/6af1e28b905985ccaa40671d?utm_campaign=1051&utm_source=git)** | Carrollton, GA, United States | On Site | Dec 08 |
+| ↳ | **[Sales Intern (Paid)](https://jobright.ai/jobs/info/6b1096528ada6a6f3d8d9161?utm_campaign=1051&utm_source=git)** | Kansas City, MO, United States | On Site | Dec 08 |
+| ↳ | **[Sales Intern (Paid)](https://jobright.ai/jobs/info/6b136e2c19a2251d9057d605?utm_campaign=1051&utm_source=git)** | Herndon, VA, United States | On Site | Dec 08 |
+| ↳ | **[Sales Intern (Paid)](https://jobright.ai/jobs/info/6b144a5519a2251d9057fe53?utm_campaign=1051&utm_source=git)** | South Plainfield, NJ, United States | On Site | Dec 08 |
+| ↳ | **[Sales Intern (Paid)](https://jobright.ai/jobs/info/6af21a8e1116f6f0a07657f3?utm_campaign=1051&utm_source=git)** | Starkville, MS, United States | On Site | Dec 08 |
+| ↳ | **[Sales Intern (Paid)](https://jobright.ai/jobs/info/6b174a24de7588c096cb1d4b?utm_campaign=1051&utm_source=git)** | Baltimore, MD, United States | On Site | Dec 08 |
+| ↳ | **[Sales Intern (Paid)](https://jobright.ai/jobs/info/6af24f901116f6f0a0768742?utm_campaign=1051&utm_source=git)** | Flowood, MS, United States | On Site | Dec 08 |
+| ↳ | **[Sales Intern (Paid)](https://jobright.ai/jobs/info/6b10968efb61782b6f9d0ede?utm_campaign=1051&utm_source=git)** | Romulus, MI, United States | On Site | Dec 08 |
 | **[Yanfeng](http://www.yfai.com/)** | **[Customer Sales Intern, Safety Systems - Summer 2027](https://jobright.ai/jobs/info/6abbeccc7119e56191cea13f?utm_campaign=1051&utm_source=git)** | Novi, MI, United States | On Site | Dec 08 |
 | **[Amrize](https://www.amrize.com)** | **[Sales and Supply Chain Intern (Summer 2027) Job Details / Amrize](https://jobright.ai/jobs/info/6b06307d3e56157448ed42ec?utm_campaign=1051&utm_source=git)** | Eagan, MN, United States | On Site | Dec 08 |
 | **[Pacific Office Automation](http://www.pacificoffice.com/)** | **[Sales Intern](https://jobright.ai/jobs/info/6b188273125a56f8b6ca3eed?utm_campaign=1051&utm_source=git)** | Beaverton, OR, United States | On Site | Dec 08 |
@@ -141,8 +142,8 @@ For a complete list, click the following sortable link below:
 | **[CVS Health](https://www.cvshealth.com/)** | **[Retail Store Management Internship Summer 2027 - Pensacola, FL (Metro)](https://jobright.ai/jobs/info/6aa8b9d417ddad6a8a47cee3?utm_campaign=1051&utm_source=git)** | Gulf Breeze, FL, United States | On Site | Dec 08 |
 | ↳ | **[Retail Store Management Internship Summer 2027 - Jacksonville, FL](https://jobright.ai/jobs/info/6aa8ba1deff87f571fc97723?utm_campaign=1051&utm_source=git)** | Jacksonville, FL, United States | On Site | Dec 08 |
 | ↳ | **[Retail Store Management Internship Summer 2027 - Philadelphia](https://jobright.ai/jobs/info/6a95e640c8763a3a87ffcf61?utm_campaign=1051&utm_source=git)** | Philadelphia, PA, United States | On Site | Dec 08 |
-| **[Fanatics](http://www.fanaticsinc.com)** | **[Summer 2027 Internship - Collector Relations Intern](https://jobright.ai/jobs/info/6af9ad311465de0d45f849b8?utm_campaign=1051&utm_source=git)** | Los Angeles, CA, United States | On Site | Dec 08 |
-| ↳ | **[Summer 2027 MBA Internship - Partnerships & Licensing Intern](https://jobright.ai/jobs/info/6af9ae581465de0d45f849d4?utm_campaign=1051&utm_source=git)** | Los Angeles, CA, United States | On Site | Dec 08 |
+| **[Fanatics](http://www.fanaticsinc.com)** | **[Summer 2027 MBA Internship - Partnerships & Licensing Intern](https://jobright.ai/jobs/info/6af9ae581465de0d45f849d4?utm_campaign=1051&utm_source=git)** | Los Angeles, CA, United States | On Site | Dec 08 |
+| ↳ | **[Summer 2027 Internship - Collector Relations Intern](https://jobright.ai/jobs/info/6af9ad311465de0d45f849b8?utm_campaign=1051&utm_source=git)** | Los Angeles, CA, United States | On Site | Dec 08 |
 | **[CVS Health](https://www.cvshealth.com/)** | **[Retail Store Management Internship Summer 2027 - Southern Westchester, NY](https://jobright.ai/jobs/info/6a95e6349fcec5442372ff61?utm_campaign=1051&utm_source=git)** | Albany, NY, United States | On Site | Dec 08 |
 | ↳ | **[Retail Store Management Internship Summer 2027 - Long Island](https://jobright.ai/jobs/info/6a95e6414c22023a07936a79?utm_campaign=1051&utm_source=git)** | Merrick, NY, United States | On Site | Dec 08 |
 | ↳ | **[Retail Store Management Internship Summer 2027 - Queens, NY](https://jobright.ai/jobs/info/6aedef4acaf8e660b87d8814?utm_campaign=1051&utm_source=git)** | Forest Hills, NY, United States | On Site | Dec 08 |
@@ -156,5 +157,4 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Retail Store Management Internship Summer 2027 - Charlotte](https://jobright.ai/jobs/info/6a95e6554c22023a07936abb?utm_campaign=1051&utm_source=git)** | Cornelius, NC, United States | On Site | Dec 08 |
 | ↳ | **[Retail Store Management Internship Summer 2027 - Chicago North Suburbs](https://jobright.ai/jobs/info/6a95e631c8763a3a87ffcf31?utm_campaign=1051&utm_source=git)** | Mount Prospect, IL, United States | On Site | Dec 08 |
 | ↳ | **[Retail Store Management Internship Summer 2027 - Indianapolis](https://jobright.ai/jobs/info/6a95e665cabc9f6703e1ac1b?utm_campaign=1051&utm_source=git)** | Indianapolis, IN, United States | On Site | Dec 08 |
-| ↳ | **[Retail Store Management Internship Summer 2027 - Chicago](https://jobright.ai/jobs/info/6a95e642cabc9f6703e1abb6?utm_campaign=1051&utm_source=git)** | Bolingbrook, IL, United States | On Site | Dec 08 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
