@@ -57,14 +57,15 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Kendra Scott](http://www.kendrascott.com)** | **[Merchandise, Planning & Allocation Intern](https://jobright.ai/jobs/info/6b1cb85b959ce4f699bfc6bf?utm_campaign=1051&utm_source=git)** | Austin, TX, United States | On Site | Dec 11 |
 | **[Tapestry](http://www.tapestry.com/)** | **[Coach Store Leadership Intern - New York/New Jersey](https://jobright.ai/jobs/info/6b1c7524959ce4f699bfb7cb?utm_campaign=1051&utm_source=git)** | New York, NY, United States | On Site | Dec 11 |
 | **[Symetra](http://www.symetra.com)** | **[2027 Life Sales Internship](https://jobright.ai/jobs/info/6b1c812bbe37db81c2bc8754?utm_campaign=1051&utm_source=git)** | Washington, United States | Remote | Dec 11 |
 | **[Mackenzie Investments](https://www.mackenzieinvestments.com/)** | **[Summer Intern 2027 - Distribution, Strategic Partnerships](https://jobright.ai/jobs/info/6b1c986b90b92e4d0cd581b2?utm_campaign=1051&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 11 |
 | **[Tapestry](http://www.tapestry.com/)** | **[Kate Spade Store Leadership Intern - Ontario, Canada](https://jobright.ai/jobs/info/6b1c7505959ce4f699bfb7bd?utm_campaign=1051&utm_source=git)** | Vaughan, Ontario, Canada | On Site | Dec 11 |
 | ↳ | **[Kate Spade Store Leadership Intern - Vancouver, Canada](https://jobright.ai/jobs/info/6b1c74fef37a0e9d31bf78d6?utm_campaign=1051&utm_source=git)** | Vancouver, British Columbia, Canada | On Site | Dec 11 |
 | ↳ | **[Kate Spade Store Leadership Intern - Commerce, CA](https://jobright.ai/jobs/info/6b1c75358765b02ed79b7652?utm_campaign=1051&utm_source=git)** | Commerce, CA, United States | On Site | Dec 11 |
-| ↳ | **[Kate Spade Store Leadership Intern - New York, NY](https://jobright.ai/jobs/info/6b1c75618765b02ed79b765b?utm_campaign=1051&utm_source=git)** | New York, NY, United States | On Site | Dec 11 |
 | ↳ | **[Kate Spade Store Leadership Intern - Central Valley, New York](https://jobright.ai/jobs/info/6b1c75708765b02ed79b7660?utm_campaign=1051&utm_source=git)** | Central Valley, NY, United States | On Site | Dec 11 |
+| ↳ | **[Kate Spade Store Leadership Intern - New York, NY](https://jobright.ai/jobs/info/6b1c75618765b02ed79b765b?utm_campaign=1051&utm_source=git)** | New York, NY, United States | On Site | Dec 11 |
 | **[JLL](http://www.jll.com/)** | **[Leasing Summer 2027 Internship - New York, NY](https://jobright.ai/jobs/info/6b1c5c748765b02ed79b6fb6?utm_campaign=1051&utm_source=git)** | New York, NY, United States | On Site | Dec 11 |
 | **[Foundation Risk Partners](https://foundationrp.com/)** | **[FRP Summer 2027 Intern](https://jobright.ai/jobs/info/6a9ae4cb13883870605948b2?utm_campaign=1051&utm_source=git)** | Orange, CA, United States | On Site | Dec 11 |
 | **[United Rentals](http://www.unitedrentals.com)** | **[Sales Intern (Paid)](https://jobright.ai/jobs/info/6b1c8873be37db81c2bc88c8?utm_campaign=1051&utm_source=git)** | South Salt Lake, UT, United States | On Site | Dec 11 |
@@ -91,20 +92,20 @@ For a complete list, click the following sortable link below:
 | **[Grit Marketing](https://www.gritmarketing.net)** | **[Entry-Level Sales Internship - Summer 2027](https://jobright.ai/jobs/info/6b1c5b378765b02ed79b6f1a?utm_campaign=1051&utm_source=git)** | Fresno County, California, United States | On Site | Dec 11 |
 | **[Goosehead Insurance](https://www.goosehead.com)** | **[Skybound Sales Internship (Nashville, TN)](https://jobright.ai/jobs/info/6b1c5b3290b92e4d0cd570d7?utm_campaign=1051&utm_source=git)** | Nashville, TN, United States | On Site | Dec 11 |
 | ↳ | **[Skybound Sales Internship (Denver, CO)](https://jobright.ai/jobs/info/6b1c5b19959ce4f699bfb0a7?utm_campaign=1051&utm_source=git)** | Denver, CO, United States | On Site | Dec 11 |
-| **[ClearDefense Pest Control](https://cleardefensepest.com)** | **[Paid Summer Sales Internship](https://jobright.ai/jobs/info/6ac92371c3a8af9c54a094e7?utm_campaign=1051&utm_source=git)** | Bartlett, TN, United States | On Site | Dec 11 |
+| **[ClearDefense Pest Control](https://cleardefensepest.com)** | **[Paid Summer Sales Internship](https://jobright.ai/jobs/info/6ac93ab6fe8f33a85d502f2b?utm_campaign=1051&utm_source=git)** | Orlando, FL, United States | On Site | Dec 11 |
 | ↳ | **[Paid Summer Sales Internship](https://jobright.ai/jobs/info/6ac920f8af788e6ad3b5a086?utm_campaign=1051&utm_source=git)** | Chantilly, VA, United States | On Site | Dec 11 |
-| ↳ | **[Paid Summer Sales Internship](https://jobright.ai/jobs/info/6ac93ab1c3a8af9c54a09d25?utm_campaign=1051&utm_source=git)** | Tampa, FL, United States | On Site | Dec 11 |
-| ↳ | **[Paid Summer Sales Internship](https://jobright.ai/jobs/info/6ac92371c3a8af9c54a094e6?utm_campaign=1051&utm_source=git)** | Nashville, TN, United States | On Site | Dec 11 |
-| ↳ | **[Paid Summer Sales Internship](https://jobright.ai/jobs/info/6ac9236ffe8f33a85d5026da?utm_campaign=1051&utm_source=git)** | Austin, TX, United States | On Site | Dec 11 |
-| ↳ | **[Paid Summer Sales Internship](https://jobright.ai/jobs/info/6ac9258faf788e6ad3b5a1a6?utm_campaign=1051&utm_source=git)** | Greenville, SC, United States | On Site | Dec 11 |
+| ↳ | **[Paid Summer Sales Internship](https://jobright.ai/jobs/info/6ac920f76355f8776ff1794b?utm_campaign=1051&utm_source=git)** | Greensboro, NC, United States | On Site | Dec 11 |
 | ↳ | **[Paid Summer Sales Internship](https://jobright.ai/jobs/info/6ac927da6355f8776ff17acc?utm_campaign=1051&utm_source=git)** | Jacksonville, FL, United States | On Site | Dec 11 |
-| ↳ | **[Paid Summer Sales Internship](https://jobright.ai/jobs/info/6b0042ca3a9a0230ab0261a6?utm_campaign=1051&utm_source=git)** | Fort Myers, FL, United States | On Site | Dec 11 |
 | ↳ | **[Paid Summer Sales Internship](https://jobright.ai/jobs/info/6acba6f5a56e5406e57bc728?utm_campaign=1051&utm_source=git)** | Knoxville, TN, United States | On Site | Dec 11 |
+| ↳ | **[Paid Summer Sales Internship](https://jobright.ai/jobs/info/6ac93ab1c3a8af9c54a09d25?utm_campaign=1051&utm_source=git)** | Tampa, FL, United States | On Site | Dec 11 |
+| ↳ | **[Paid Summer Sales Internship](https://jobright.ai/jobs/info/6ac9258faf788e6ad3b5a1a6?utm_campaign=1051&utm_source=git)** | Greenville, SC, United States | On Site | Dec 11 |
+| ↳ | **[Paid Summer Sales Internship](https://jobright.ai/jobs/info/6ac9236efcdafb60c6a4af8f?utm_campaign=1051&utm_source=git)** | Charleston, SC, United States | On Site | Dec 11 |
 | ↳ | **[Paid Summer Sales Internship](https://jobright.ai/jobs/info/6ac927ddc3a8af9c54a095d2?utm_campaign=1051&utm_source=git)** | Augusta, GA, United States | On Site | Dec 11 |
 | ↳ | **[Paid Summer Sales Internship](https://jobright.ai/jobs/info/6ac92371d4a5a03707410eca?utm_campaign=1051&utm_source=git)** | Lexington, KY, United States | On Site | Dec 11 |
-| ↳ | **[Paid Summer Sales Internship](https://jobright.ai/jobs/info/6ac9236efcdafb60c6a4af8f?utm_campaign=1051&utm_source=git)** | Charleston, SC, United States | On Site | Dec 11 |
-| ↳ | **[Paid Summer Sales Internship](https://jobright.ai/jobs/info/6ac93ab6fe8f33a85d502f2b?utm_campaign=1051&utm_source=git)** | Orlando, FL, United States | On Site | Dec 11 |
-| ↳ | **[Paid Summer Sales Internship](https://jobright.ai/jobs/info/6ac920f76355f8776ff1794b?utm_campaign=1051&utm_source=git)** | Greensboro, NC, United States | On Site | Dec 11 |
+| ↳ | **[Paid Summer Sales Internship](https://jobright.ai/jobs/info/6b0042ca3a9a0230ab0261a6?utm_campaign=1051&utm_source=git)** | Fort Myers, FL, United States | On Site | Dec 11 |
+| ↳ | **[Paid Summer Sales Internship](https://jobright.ai/jobs/info/6ac9236ffe8f33a85d5026da?utm_campaign=1051&utm_source=git)** | Austin, TX, United States | On Site | Dec 11 |
+| ↳ | **[Paid Summer Sales Internship](https://jobright.ai/jobs/info/6ac92371c3a8af9c54a094e7?utm_campaign=1051&utm_source=git)** | Bartlett, TN, United States | On Site | Dec 11 |
+| ↳ | **[Paid Summer Sales Internship](https://jobright.ai/jobs/info/6ac92371c3a8af9c54a094e6?utm_campaign=1051&utm_source=git)** | Nashville, TN, United States | On Site | Dec 11 |
 | **[Tillung Tampa Bay](www.tillungtampabay.com)** | **[Full-Time Real Estate Appointment Setter Intern](https://jobright.ai/jobs/info/6b1ca5ea75a7562d0085db9e?utm_campaign=1051&utm_source=git)** | Tampa, FL, United States | On Site | Dec 11 |
 | **[Bombardier](https://www.bombardier.com/en/aerospace.html)** | **[Intern, Sales Engineering - Business Aviation (Winter 2027)](https://jobright.ai/jobs/info/6af7ea2642ae65e2c8f3a181?utm_campaign=1051&utm_source=git)** | Dorval, QC, Canada | Hybrid | Dec 11 |
 | **[DMA - DuCharme, McMillen & Associates, Inc.](https://www.dmainc.com/)** | **[Business Development Intern - Summer 2027](https://jobright.ai/jobs/info/6a8dd9b4cc0cf27068525a06?utm_campaign=1051&utm_source=git)** | Indianapolis, IN, United States | Hybrid | Dec 11 |
@@ -117,6 +118,7 @@ For a complete list, click the following sortable link below:
 | **[Train Olm](https://trainolm.com)** | **[Sales Development Intern, SaaS — Commission Only (Remote, US)](https://jobright.ai/jobs/info/6b1c3911c556152b40921266?utm_campaign=1051&utm_source=git)** | United States | Remote | Dec 11 |
 | **[Jordan's Furniture](http://www.jordans.com/)** | **[Retail Management Intern](https://jobright.ai/jobs/info/6b1b0adb33da2cbc90ec5022?utm_campaign=1051&utm_source=git)** | 50 Walkers Brook Dr, Reading, MA 01867, United States | On Site | Dec 11 |
 | **[Willow Bridge Property Company](https://www.willowbridgepc.com)** | **[Property Management Internship](https://jobright.ai/jobs/info/6b12f29e64a918e3999f6a6f?utm_campaign=1051&utm_source=git)** | Franklin, MA, United States | On Site | Dec 11 |
+| ↳ | **[Property Management Internship](https://jobright.ai/jobs/info/6b1bfbc94818b9566e3180c9?utm_campaign=1051&utm_source=git)** | San Jose, CA, United States | On Site | Dec 11 |
 | **[Prologis](http://www.prologis.com)** | **[Capital Deployment Intern](https://jobright.ai/jobs/info/6ae261d2eb7e8f715a60d7c5?utm_campaign=1051&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 11 |
 | **[Eagle Business Credit](http://www.eaglebusinesscredit.com/)** | **[Sales Internship (May 2027)](https://jobright.ai/jobs/info/6b1c33bc4818b9566e318ee1?utm_campaign=1051&utm_source=git)** | Woodstock, GA, United States | On Site | Dec 11 |
 | **[Henkel](http://www.henkel.com)** | **[Commercial Sales Intern, Value Channel- Summer 2027](https://jobright.ai/jobs/info/6b1a2c4e18e1c1bd2ce4be2c?utm_campaign=1051&utm_source=git)** | Nashville, TN, United States | On Site | Dec 11 |
@@ -135,9 +137,9 @@ For a complete list, click the following sortable link below:
 | **[Carolina Core FC](https://www.carolinacorefc.com)** | **[Ticket Sales Internship (Spring 2027)](https://jobright.ai/jobs/info/6b1c28b5c556152b40920d1b?utm_campaign=1051&utm_source=git)** | High Point, NC, United States | On Site | Dec 11 |
 | **[Stephens](https://www.stephens.com)** | **[2027 Stephens Insurance Summer Intern](https://jobright.ai/jobs/info/6aa967c509ae03adcacdd38f?utm_campaign=1051&utm_source=git)** | Little Rock, AR, United States | On Site | Dec 11 |
 | **[Comparion Insurance Agency](https://www.comparioninsurance.com)** | **[Texas - Sales Internship (Comparion) - Summer 2027](https://jobright.ai/jobs/info/6ae49c11d45dc30fb7d30916?utm_campaign=1051&utm_source=git)** | Houston, TX, United States | On Site | Dec 11 |
-| **[RBC](https://www.rbc.com)** | **[Client Advisor Intern](https://jobright.ai/jobs/info/6b1c2853be37db81c2bc6ba9?utm_campaign=1051&utm_source=git)** | Windsor, ON, Canada | On Site | Dec 11 |
+| **[RBC](https://www.rbc.com)** | **[Client Advisor Intern](https://jobright.ai/jobs/info/6aeba14ca0b134121d99cadd?utm_campaign=1051&utm_source=git)** | Saguenay, QC, Canada | On Site | Dec 11 |
+| ↳ | **[Client Advisor Intern](https://jobright.ai/jobs/info/6b1c2853be37db81c2bc6ba9?utm_campaign=1051&utm_source=git)** | Windsor, ON, Canada | On Site | Dec 11 |
 | ↳ | **[Client Advisor Intern](https://jobright.ai/jobs/info/6b11d3dbd9699dd7c0d8f1c7?utm_campaign=1051&utm_source=git)** | Baie-Comeau, Quebec, Canada | On Site | Dec 11 |
-| ↳ | **[Client Advisor Intern](https://jobright.ai/jobs/info/6aeba14ca0b134121d99cadd?utm_campaign=1051&utm_source=git)** | Saguenay, QC, Canada | On Site | Dec 11 |
 | **[The Buckle, Inc.](http://www.buckle.com)** | **[Women's Buying Internship (Summer 2027)](https://jobright.ai/jobs/info/6ace9b494391691a335adb01?utm_campaign=1051&utm_source=git)** | Kearney, NE, United States | On Site | Dec 11 |
 | **[Altitude Promotions](https://altitudepromotions.com)** | **[Sales Intern- January 2027](https://jobright.ai/jobs/info/6b144f99de6c72603b514c6c?utm_campaign=1051&utm_source=git)** | Dallas, Texas, United States | On Site | Dec 11 |
 | **[Heritage Landscape Supply Group, Inc.](https://www.heritagelandscapesupplygroup.com)** | **[2027 Midwest Branch Intern - Multiple Locations](https://jobright.ai/jobs/info/6ae23c4eeb7e8f715a60bc3d?utm_campaign=1051&utm_source=git)** | Northeast Region, United States | On Site | Dec 11 |
@@ -155,6 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Masonic Medical Research Institute - MMRI](https://www.mmri.edu)** | **[Development Intern-Paid Internship](https://jobright.ai/jobs/info/6b1c5fd649b4975ff6bde865?utm_campaign=1051&utm_source=git)** | Utica, NY, United States | On Site | Dec 11 |
 | **[Heritage Pool Supply Group, Inc.](https://www.heritagepoolsupplygroup.com)** | **[2027 Midwest Branch Intern - Multiple Locations](https://jobright.ai/jobs/info/6af4f2b9cbd2ee75d155eac5?utm_campaign=1051&utm_source=git)** | Joliet, IL, United States | On Site | Dec 11 |
 | **[Nissan Motor Corporation](https://www.nissan-global.com/EN/)** | **[NMAC Sales Ops Intern - Summer 2027 - Franklin, TN](https://jobright.ai/jobs/info/6ac6d796d9621c5b283ab08d?utm_campaign=1051&utm_source=git)** | Franklin, TN, United States | On Site | Dec 11 |
-| ↳ | **[Retail Market Performance Intern - Summer 2027 - Franklin, TN](https://jobright.ai/jobs/info/6ac6d794064da25272e1ca65?utm_campaign=1051&utm_source=git)** | Franklin, TN, United States | On Site | Dec 11 |
-| **[Scotlynn](http://scotlynn.com)** | **[Logistics Account Manager Associate - Internship](https://jobright.ai/jobs/info/6ae21b4d1f9d9308370ae25a?utm_campaign=1051&utm_source=git)** | Fort Myers, FL, United States | On Site | Dec 11 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
