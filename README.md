@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Octaura](https://www.octaura.com)** | **[Intern, Sales GTM](https://jobright.ai/jobs/info/6afaca2b1460f8021289d121?utm_campaign=1051&utm_source=git)** | New York, NY, United States | On Site | Dec 14 |
 | **[GHA Technologies, Inc](http://gha-associates.com/)** | **[Sales Intern](https://jobright.ai/jobs/info/6b20e6e18c0267a494465cea?utm_campaign=1051&utm_source=git)** | Tampa, FL, United States | On Site | Dec 14 |
 | ↳ | **[Sales Intern](https://jobright.ai/jobs/info/6b20e6dd22255db1d5b2d0ec?utm_campaign=1051&utm_source=git)** | Salt Lake City, UT, United States | On Site | Dec 14 |
 | ↳ | **[Sales Intern](https://jobright.ai/jobs/info/6b20e6cf5db7d5b78193dc90?utm_campaign=1051&utm_source=git)** | Cleveland, OH, United States | On Site | Dec 14 |
@@ -65,17 +66,17 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Sales Intern](https://jobright.ai/jobs/info/6b20e6c7e8907145b65b8498?utm_campaign=1051&utm_source=git)** | Newark, NJ, United States | On Site | Dec 14 |
 | ↳ | **[Sales Intern](https://jobright.ai/jobs/info/6b20e6c5e336e7f922a2e7fc?utm_campaign=1051&utm_source=git)** | Indianapolis, IN, United States | On Site | Dec 14 |
 | ↳ | **[Sales Intern](https://jobright.ai/jobs/info/6b20e6c5e336e7f922a2e7fb?utm_campaign=1051&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 14 |
-| ↳ | **[Sales Intern](https://jobright.ai/jobs/info/6b20e6c4cc9b43b09beb6f72?utm_campaign=1051&utm_source=git)** | Seattle, WA, United States | On Site | Dec 14 |
 | ↳ | **[Sales Intern](https://jobright.ai/jobs/info/6b20e6c4e336e7f922a2e7fa?utm_campaign=1051&utm_source=git)** | Portland, OR, United States | On Site | Dec 14 |
+| ↳ | **[Sales Intern](https://jobright.ai/jobs/info/6b20e6c4cc9b43b09beb6f72?utm_campaign=1051&utm_source=git)** | Seattle, WA, United States | On Site | Dec 14 |
 | ↳ | **[Sales Intern](https://jobright.ai/jobs/info/6b20e6c3999440b862fdddec?utm_campaign=1051&utm_source=git)** | Denver, CO, United States | On Site | Dec 14 |
 | ↳ | **[Sales Intern](https://jobright.ai/jobs/info/6b20e6c2b85f755e2217031c?utm_campaign=1051&utm_source=git)** | Nashville, TN, United States | On Site | Dec 14 |
-| ↳ | **[Sales Intern](https://jobright.ai/jobs/info/6b20e6c05db7d5b78193dc8d?utm_campaign=1051&utm_source=git)** | Houston, TX, United States | On Site | Dec 14 |
 | ↳ | **[Sales Intern](https://jobright.ai/jobs/info/6b20e6c00f54700d33890894?utm_campaign=1051&utm_source=git)** | Chicago, IL, United States | On Site | Dec 14 |
+| ↳ | **[Sales Intern](https://jobright.ai/jobs/info/6b20e6c05db7d5b78193dc8d?utm_campaign=1051&utm_source=git)** | Houston, TX, United States | On Site | Dec 14 |
 | ↳ | **[Sales Intern](https://jobright.ai/jobs/info/6b20e6bfb85f755e2217031b?utm_campaign=1051&utm_source=git)** | Minneapolis, MN, United States | On Site | Dec 14 |
 | ↳ | **[Sales Intern](https://jobright.ai/jobs/info/6b20e6bd0f54700d33890893?utm_campaign=1051&utm_source=git)** | Miami, FL, United States | On Site | Dec 14 |
-| ↳ | **[Sales Intern](https://jobright.ai/jobs/info/6b20e6bcb60c288f0739e616?utm_campaign=1051&utm_source=git)** | Austin, TX, United States | On Site | Dec 14 |
-| ↳ | **[Sales Intern](https://jobright.ai/jobs/info/6b20e6bccc9b43b09beb6f70?utm_campaign=1051&utm_source=git)** | Dallas, TX, United States | On Site | Dec 14 |
 | ↳ | **[Sales Intern](https://jobright.ai/jobs/info/6b20e6bc22255db1d5b2d0e9?utm_campaign=1051&utm_source=git)** | Boston, MA, United States | On Site | Dec 14 |
+| ↳ | **[Sales Intern](https://jobright.ai/jobs/info/6b20e6bccc9b43b09beb6f70?utm_campaign=1051&utm_source=git)** | Dallas, TX, United States | On Site | Dec 14 |
+| ↳ | **[Sales Intern](https://jobright.ai/jobs/info/6b20e6bcb60c288f0739e616?utm_campaign=1051&utm_source=git)** | Austin, TX, United States | On Site | Dec 14 |
 | ↳ | **[Sales Intern](https://jobright.ai/jobs/info/6b20e6b80f54700d33890891?utm_campaign=1051&utm_source=git)** | St. Louis, MO, United States | On Site | Dec 14 |
 | ↳ | **[Sales Intern](https://jobright.ai/jobs/info/6b20e6b5999440b862fdddea?utm_campaign=1051&utm_source=git)** | Jacksonville, FL, United States | On Site | Dec 14 |
 | **[Red Bull](https://redbull.com)** | **[2027 Internship, Summer - Box Office](https://jobright.ai/jobs/info/6b20dda54ae9a950287becc0?utm_campaign=1051&utm_source=git)** | Harrison, NJ, United States | On Site | Dec 14 |
@@ -86,23 +87,23 @@ For a complete list, click the following sortable link below:
 | **[Nestlé Nespresso SA](http://www.nespresso.com)** | **[2027 Nespresso Supply Chain Planning Rotational Internship](https://jobright.ai/jobs/info/6b20d98de8907145b65b82e4?utm_campaign=1051&utm_source=git)** | New York, NY, United States | On Site | Dec 14 |
 | **[Macquarie Group](https://www.macquarie.com)** | **[2028 Macquarie Capital Summer Internship Program - Technology and Services](https://jobright.ai/jobs/info/6b20d255e8907145b65b81f8?utm_campaign=1051&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 14 |
 | ↳ | **[2028 Macquarie Capital Summer Internship Program](https://jobright.ai/jobs/info/6b20d231b85f755e221700bc?utm_campaign=1051&utm_source=git)** | New York City metropolitan area, United States | Hybrid | Dec 14 |
-| **[NASA Jet Propulsion Laboratory](http://www.jpl.nasa.gov/)** | **[Subcontracts Business Operations (Academic Part Time Intern)](https://jobright.ai/jobs/info/6b20998ecc9b43b09beb644b?utm_campaign=1051&utm_source=git)** | Pasadena, California, United States | On Site | Dec 14 |
+| **[NASA Jet Propulsion Laboratory](http://www.jpl.nasa.gov/)** | **[Subcontracts Business Operations (Academic Part Time Intern)](https://jobright.ai/jobs/info/6b20d2f1b85f755e221700c8?utm_campaign=1051&utm_source=git)** | Pasadena, CA, United States | On Site | Dec 14 |
 | ↳ | **[Subcontracts Business Operations (Academic Part Time Intern)](https://jobright.ai/jobs/info/6ab450dbd2f5fbd604be2d94?utm_campaign=1051&utm_source=git)** | Pasadena, California, United States | On Site | Dec 14 |
-| ↳ | **[Subcontracts Business Operations (Academic Part Time Intern)](https://jobright.ai/jobs/info/6b20d2f1b85f755e221700c8?utm_campaign=1051&utm_source=git)** | Pasadena, CA, United States | On Site | Dec 14 |
+| ↳ | **[Subcontracts Business Operations (Academic Part Time Intern)](https://jobright.ai/jobs/info/6b20998ecc9b43b09beb644b?utm_campaign=1051&utm_source=git)** | Pasadena, California, United States | On Site | Dec 14 |
 | **[Zayo Group](http://www.zayo.com)** | **[Summer 2027 Internship – Business & Commercial](https://jobright.ai/jobs/info/6b20d916e336e7f922a2e62c?utm_campaign=1051&utm_source=git)** | Denver, CO, United States | Hybrid | Dec 14 |
 | **[RBC](https://www.rbc.com)** | **[Summer 2027, Personal Banking - Client Advisor Intern, Saskatchewan](https://jobright.ai/jobs/info/6b2070d122255db1d5b2ba14?utm_campaign=1051&utm_source=git)** | Regina, SK, Canada | On Site | Dec 14 |
 | **[Lotus Sales](www.lotussales.co)** | **[Summer Sales Internship - Make $7,000 - $20,000+ (Training Provided)](https://jobright.ai/jobs/info/6b20174a4ae9a950287bb74f?utm_campaign=1051&utm_source=git)** | The Hammocks, FL, United States | On Site | Dec 14 |
 | ↳ | **[Summer Sales Internship - Make $7,000 - $20,000+ (Training Provided)](https://jobright.ai/jobs/info/6b1fdeeb4ae9a950287bac68?utm_campaign=1051&utm_source=git)** | New Braunfels, TX, United States | On Site | Dec 14 |
-| ↳ | **[Summer Sales Internship - Make $7,000 - $20,000+ (Training Provided)](https://jobright.ai/jobs/info/6b20336f8c0267a494463131?utm_campaign=1051&utm_source=git)** | Palm Harbor, FL, United States | On Site | Dec 14 |
 | ↳ | **[Summer Sales Internship - Make $7,000 - $20,000+ (Training Provided)](https://jobright.ai/jobs/info/6b204f8d4ae9a950287bcad7?utm_campaign=1051&utm_source=git)** | Winter Haven, FL, United States | On Site | Dec 14 |
+| ↳ | **[Summer Sales Internship - Make $7,000 - $20,000+ (Training Provided)](https://jobright.ai/jobs/info/6b20336f8c0267a494463131?utm_campaign=1051&utm_source=git)** | Palm Harbor, FL, United States | On Site | Dec 14 |
 | **[Career Launch Tech Initiative](www.careerslaunch.org)** | **[Business Development Intern](https://jobright.ai/jobs/info/6b20c17a999440b862fdd73d?utm_campaign=1051&utm_source=git)** | Los Angeles, CA, United States | Remote | Dec 14 |
 | **[RBC](https://www.rbc.com)** | **[Client Advisor](https://jobright.ai/jobs/info/6b201c8c999440b862fdaa16?utm_campaign=1051&utm_source=git)** | Crystal City, MB, Canada | On Site | Dec 14 |
 | ↳ | **[Summer 2027, Personal Banking - Client Advisor Intern, Manitoba](https://jobright.ai/jobs/info/6b20709e0f54700d3388f2bc?utm_campaign=1051&utm_source=git)** | Winnipeg, MB, Canada | On Site | Dec 14 |
-| ↳ | **[Summer 2027 - Client Advisor Student Intern](https://jobright.ai/jobs/info/6b2080e10f54700d3388f77d?utm_campaign=1051&utm_source=git)** | Saanich, British Columbia, Canada | On Site | Dec 14 |
-| ↳ | **[2027 Summer - Client Advisor Student Intern](https://jobright.ai/jobs/info/6b2054c75db7d5b78193bc1b?utm_campaign=1051&utm_source=git)** | Montreal, QC, Canada | On Site | Dec 14 |
-| ↳ | **[Summer 2027-Personal Banking, North Western Ontario](https://jobright.ai/jobs/info/6b2070b8999440b862fdc6e9?utm_campaign=1051&utm_source=git)** | Thunder Bay, ON, Canada | On Site | Dec 14 |
 | ↳ | **[2027 Summer - Client Advisor Student Intern](https://jobright.ai/jobs/info/6b2054a34ae9a950287bcce3?utm_campaign=1051&utm_source=git)** | Kirkland, QC, Canada | On Site | Dec 14 |
 | ↳ | **[2027 Summer - Client Advisor Student Intern](https://jobright.ai/jobs/info/6b2054a7999440b862fdbd07?utm_campaign=1051&utm_source=git)** | Gatineau, QC, Canada | On Site | Dec 14 |
+| ↳ | **[2027 Summer - Client Advisor Student Intern](https://jobright.ai/jobs/info/6b2054c75db7d5b78193bc1b?utm_campaign=1051&utm_source=git)** | Montreal, QC, Canada | On Site | Dec 14 |
+| ↳ | **[Summer 2027-Personal Banking, North Western Ontario](https://jobright.ai/jobs/info/6b2070b8999440b862fdc6e9?utm_campaign=1051&utm_source=git)** | Thunder Bay, ON, Canada | On Site | Dec 14 |
+| ↳ | **[Summer 2027 - Client Advisor Student Intern](https://jobright.ai/jobs/info/6b2080e10f54700d3388f77d?utm_campaign=1051&utm_source=git)** | Saanich, British Columbia, Canada | On Site | Dec 14 |
 | ↳ | **[2027 Summer - Client Advisor Student Intern](https://jobright.ai/jobs/info/6b2070ace8907145b65b6efd?utm_campaign=1051&utm_source=git)** | Québec, Quebec, Canada | On Site | Dec 14 |
 | **[Cushman & Wakefield](https://www.cushmanwakefield.com)** | **[EIC CM Investment Sales Intern](https://jobright.ai/jobs/info/6b206e31e8907145b65b6dfe?utm_campaign=1051&utm_source=git)** | Los Angeles, CA, United States | On Site | Dec 14 |
 | ↳ | **[EIC CM Investment Sales Intern](https://jobright.ai/jobs/info/6b2071e8cc9b43b09beb5969?utm_campaign=1051&utm_source=git)** | Los Angeles, CA, United States | On Site | Dec 14 |
@@ -120,13 +121,13 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Summer Sales Internship - Make $7,000 - $20,000+ (Training Provided)](https://jobright.ai/jobs/info/6b20a3c822255db1d5b2c6cd?utm_campaign=1051&utm_source=git)** | Boone, NC, United States | On Site | Dec 14 |
 | ↳ | **[Summer Sales Internship - Make $7,000 - $20,000+ (Training Provided)](https://jobright.ai/jobs/info/6b20a3c722255db1d5b2c6cc?utm_campaign=1051&utm_source=git)** | San Marcos, TX, United States | On Site | Dec 14 |
 | ↳ | **[Summer Sales Internship - Make $7,000 - $20,000+ (Training Provided)](https://jobright.ai/jobs/info/6b20a3c7e8907145b65b7ac0?utm_campaign=1051&utm_source=git)** | Crystal Lake, IL, United States | On Site | Dec 14 |
-| ↳ | **[Summer Sales Internship - Make $7,000 - $20,000+ (Training Provided)](https://jobright.ai/jobs/info/6b20a3c4999440b862fdd3f8?utm_campaign=1051&utm_source=git)** | West Chester, PA, United States | On Site | Dec 14 |
 | ↳ | **[Summer Sales Internship - Make $7,000 - $20,000+ (Training Provided)](https://jobright.ai/jobs/info/6b20a3c48c0267a494465362?utm_campaign=1051&utm_source=git)** | South Orange, NJ, United States | On Site | Dec 14 |
+| ↳ | **[Summer Sales Internship - Make $7,000 - $20,000+ (Training Provided)](https://jobright.ai/jobs/info/6b20a3c4999440b862fdd3f8?utm_campaign=1051&utm_source=git)** | West Chester, PA, United States | On Site | Dec 14 |
 | ↳ | **[Summer Sales Internship - Make $7,000 - $20,000+ (Training Provided)](https://jobright.ai/jobs/info/6b20a3c3a3e8a71b2c7e14ce?utm_campaign=1051&utm_source=git)** | Sugar Grove, IL, United States | On Site | Dec 14 |
 | ↳ | **[Summer Sales Internship - Make $7,000 - $20,000+ (Training Provided)](https://jobright.ai/jobs/info/6b20a3c3b85f755e2216f984?utm_campaign=1051&utm_source=git)** | Bowling Green, OH, United States | On Site | Dec 14 |
-| ↳ | **[Summer Sales Internship - Make $7,000 - $20,000+ (Training Provided)](https://jobright.ai/jobs/info/6b20a3c24ae9a950287be3e5?utm_campaign=1051&utm_source=git)** | Edwardsville, IL, United States | On Site | Dec 14 |
-| ↳ | **[Summer Sales Internship - Make $7,000 - $20,000+ (Training Provided)](https://jobright.ai/jobs/info/6b20a3c28c0267a494465361?utm_campaign=1051&utm_source=git)** | Vestal, NY, United States | On Site | Dec 14 |
 | ↳ | **[Summer Sales Internship - Make $7,000 - $20,000+ (Training Provided)](https://jobright.ai/jobs/info/6b20a3c20f54700d3388ff22?utm_campaign=1051&utm_source=git)** | Glassboro, NJ, United States | On Site | Dec 14 |
+| ↳ | **[Summer Sales Internship - Make $7,000 - $20,000+ (Training Provided)](https://jobright.ai/jobs/info/6b20a3c28c0267a494465361?utm_campaign=1051&utm_source=git)** | Vestal, NY, United States | On Site | Dec 14 |
+| ↳ | **[Summer Sales Internship - Make $7,000 - $20,000+ (Training Provided)](https://jobright.ai/jobs/info/6b20a3c24ae9a950287be3e5?utm_campaign=1051&utm_source=git)** | Edwardsville, IL, United States | On Site | Dec 14 |
 | ↳ | **[Summer Sales Internship - Make $7,000 - $20,000+ (Training Provided)](https://jobright.ai/jobs/info/6b20a3c14ae9a950287be3e4?utm_campaign=1051&utm_source=git)** | Pleasant Hill, CA, United States | On Site | Dec 14 |
 | **[Novo Nordisk](https://www.novonordisk.com)** | **[Technical Sales Summer 2027 Internship (U.S.)](https://jobright.ai/jobs/info/6aa03d14a2266b538d22f057?utm_campaign=1051&utm_source=git)** | Irving, TX, United States | On Site | Dec 14 |
 | **[Keller Williams Realty, LLC](https://www.kw.com)** | **[Real Estate Agent](https://jobright.ai/jobs/info/6b209708b60c288f0739db77?utm_campaign=1051&utm_source=git)** | Bellingham, WA, United States | Hybrid | Dec 14 |
@@ -143,18 +144,17 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Summer Sales Internship - Make $7,000 - $20,000+ (Training Provided)](https://jobright.ai/jobs/info/6b2087b8e336e7f922a2d905?utm_campaign=1051&utm_source=git)** | Leander, TX, United States | On Site | Dec 14 |
 | ↳ | **[Summer Sales Internship - Make $7,000 - $20,000+ (Training Provided)](https://jobright.ai/jobs/info/6b2087b7e336e7f922a2d904?utm_campaign=1051&utm_source=git)** | Hamilton, OH, United States | On Site | Dec 14 |
 | ↳ | **[Summer Sales Internship - Make $7,000 - $20,000+ (Training Provided)](https://jobright.ai/jobs/info/6b2087b45db7d5b78193cd9e?utm_campaign=1051&utm_source=git)** | Troy, NY, United States | On Site | Dec 14 |
+| ↳ | **[Summer Sales Internship - Make $7,000 - $20,000+ (Training Provided)](https://jobright.ai/jobs/info/6b2087b3e8907145b65b764b?utm_campaign=1051&utm_source=git)** | Mount Vernon, NY, United States | On Site | Dec 14 |
 | ↳ | **[Summer Sales Internship - Make $7,000 - $20,000+ (Training Provided)](https://jobright.ai/jobs/info/6b2087b3e8907145b65b764c?utm_campaign=1051&utm_source=git)** | Greenville, NC, United States | On Site | Dec 14 |
 | ↳ | **[Summer Sales Internship - Make $7,000 - $20,000+ (Training Provided)](https://jobright.ai/jobs/info/6b2087b3b60c288f0739d7c1?utm_campaign=1051&utm_source=git)** | O'Fallon, MO, United States | On Site | Dec 14 |
-| ↳ | **[Summer Sales Internship - Make $7,000 - $20,000+ (Training Provided)](https://jobright.ai/jobs/info/6b2087b3e8907145b65b764b?utm_campaign=1051&utm_source=git)** | Mount Vernon, NY, United States | On Site | Dec 14 |
 | ↳ | **[Summer Sales Internship - Make $7,000 - $20,000+ (Training Provided)](https://jobright.ai/jobs/info/6b2087b2b60c288f0739d7c0?utm_campaign=1051&utm_source=git)** | Harrisburg, PA, United States | On Site | Dec 14 |
 | ↳ | **[Summer Sales Internship - Make $7,000 - $20,000+ (Training Provided)](https://jobright.ai/jobs/info/6b2087b2e8907145b65b764a?utm_campaign=1051&utm_source=git)** | Reading, PA, United States | On Site | Dec 14 |
+| ↳ | **[Summer Sales Internship - Make $7,000 - $20,000+ (Training Provided)](https://jobright.ai/jobs/info/6b2087b0b60c288f0739d7bf?utm_campaign=1051&utm_source=git)** | Bethlehem, PA, United States | On Site | Dec 14 |
 | ↳ | **[Summer Sales Internship - Make $7,000 - $20,000+ (Training Provided)](https://jobright.ai/jobs/info/6b2087b0e8907145b65b7649?utm_campaign=1051&utm_source=git)** | Euless, TX, United States | On Site | Dec 14 |
 | ↳ | **[Summer Sales Internship - Make $7,000 - $20,000+ (Training Provided)](https://jobright.ai/jobs/info/6b2087b022255db1d5b2c1e3?utm_campaign=1051&utm_source=git)** | Rockwall, TX, United States | On Site | Dec 14 |
-| ↳ | **[Summer Sales Internship - Make $7,000 - $20,000+ (Training Provided)](https://jobright.ai/jobs/info/6b2087b0b60c288f0739d7bf?utm_campaign=1051&utm_source=git)** | Bethlehem, PA, United States | On Site | Dec 14 |
 | ↳ | **[Summer Sales Internship - Make $7,000 - $20,000+ (Training Provided)](https://jobright.ai/jobs/info/6b2087afa3e8a71b2c7e0fc2?utm_campaign=1051&utm_source=git)** | Wheaton, IL, United States | On Site | Dec 14 |
-| ↳ | **[Summer Sales Internship - Make $7,000 - $20,000+ (Training Provided)](https://jobright.ai/jobs/info/6b2087ae22255db1d5b2c1e2?utm_campaign=1051&utm_source=git)** | Mansfield, TX, United States | On Site | Dec 14 |
 | ↳ | **[Summer Sales Internship - Make $7,000 - $20,000+ (Training Provided)](https://jobright.ai/jobs/info/6b2087aea3e8a71b2c7e0fc1?utm_campaign=1051&utm_source=git)** | Concord, NC, United States | On Site | Dec 14 |
+| ↳ | **[Summer Sales Internship - Make $7,000 - $20,000+ (Training Provided)](https://jobright.ai/jobs/info/6b2087ae22255db1d5b2c1e2?utm_campaign=1051&utm_source=git)** | Mansfield, TX, United States | On Site | Dec 14 |
 | ↳ | **[Summer Sales Internship - Make $7,000 - $20,000+ (Training Provided)](https://jobright.ai/jobs/info/6b2087ad4ae9a950287bdede?utm_campaign=1051&utm_source=git)** | Celina, TX, United States | On Site | Dec 14 |
 | ↳ | **[Summer Sales Internship - Make $7,000 - $20,000+ (Training Provided)](https://jobright.ai/jobs/info/6b2087ac0f54700d3388fa4a?utm_campaign=1051&utm_source=git)** | Kyle, TX, United States | On Site | Dec 14 |
-| ↳ | **[Summer Sales Internship - Make $7,000 - $20,000+ (Training Provided)](https://jobright.ai/jobs/info/6b2087ab0f54700d3388fa47?utm_campaign=1051&utm_source=git)** | Midland, TX, United States | On Site | Dec 14 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
