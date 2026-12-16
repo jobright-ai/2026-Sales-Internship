@@ -57,6 +57,24 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Alstom](https://www.alstom.com/)** | **[Intern - Proposal Coordinator](https://jobright.ai/jobs/info/6b21bf207f1a1669054d2d67?utm_campaign=1051&utm_source=git)** | Saint-Bruno, QC, Canada | On Site | Dec 15 |
+| **[Galaxy](https://www.galaxy.com)** | **[2027 Sales and Trading Internships - NYC](https://jobright.ai/jobs/info/6aea1fb11ba298c77776fb16?utm_campaign=1051&utm_source=git)** | New York City, NY, United States | On Site | Dec 15 |
+| **[BrandSafway](https://www.brandsafway.com/)** | **[Intern, Sales](https://jobright.ai/jobs/info/6afc9e0694232f5ac42cfe47?utm_campaign=1051&utm_source=git)** | Chicago, IL, United States | On Site | Dec 15 |
+| ↳ | **[Sales & Business Development Intern](https://jobright.ai/jobs/info/6afc9be194232f5ac42cfc9b?utm_campaign=1051&utm_source=git)** | Canton, MA, United States | On Site | Dec 15 |
+| **[RBC](https://www.rbc.com)** | **[2027 Summer - Client Advisor Student Intern](https://jobright.ai/jobs/info/6b21768d1622c669628fab72?utm_campaign=1051&utm_source=git)** | Ottawa, ON, Canada | On Site | Dec 15 |
+| ↳ | **[2027 Summer - Client Advisor Student Intern](https://jobright.ai/jobs/info/6b2054a34ae9a950287bcce3?utm_campaign=1051&utm_source=git)** | Kirkland, QC, Canada | On Site | Dec 15 |
+| ↳ | **[2027 Summer - Client Advisor Student Intern](https://jobright.ai/jobs/info/6b2054c75db7d5b78193bc1b?utm_campaign=1051&utm_source=git)** | Montreal, QC, Canada | On Site | Dec 15 |
+| ↳ | **[Client Advisor Intern](https://jobright.ai/jobs/info/6b2159a07f1a1669054ce48f?utm_campaign=1051&utm_source=git)** | Sept-Îles, Quebec, Canada | On Site | Dec 15 |
+| ↳ | **[Client Advisor Intern](https://jobright.ai/jobs/info/6b1c2853be37db81c2bc6ba9?utm_campaign=1051&utm_source=git)** | Windsor, ON, Canada | On Site | Dec 15 |
+| ↳ | **[2027 Summer - Client Advisor Student Intern](https://jobright.ai/jobs/info/6b2047f1999440b862fdb8f0?utm_campaign=1051&utm_source=git)** | Sherbrooke, Quebec, Canada | On Site | Dec 15 |
+| ↳ | **[Client Advisor Intern](https://jobright.ai/jobs/info/6b1c2f7075a7562d0085bc96?utm_campaign=1051&utm_source=git)** | Rimouski, QC, Canada | On Site | Dec 15 |
+| ↳ | **[Summer 2027 - Client Advisor Student Intern](https://jobright.ai/jobs/info/6b2080e10f54700d3388f77d?utm_campaign=1051&utm_source=git)** | Saanich, British Columbia, Canada | On Site | Dec 15 |
+| ↳ | **[2027 Summer - Client Advisor Student Intern](https://jobright.ai/jobs/info/6b2054a7999440b862fdbd07?utm_campaign=1051&utm_source=git)** | Gatineau, QC, Canada | On Site | Dec 15 |
+| ↳ | **[Client Advisor Intern](https://jobright.ai/jobs/info/6b11d3dbd9699dd7c0d8f1c7?utm_campaign=1051&utm_source=git)** | Baie-Comeau, Quebec, Canada | On Site | Dec 15 |
+| **[SRS Distribution, Inc.](http://www.srsdistribution.com)** | **[2027 Midwest Branch Intern - Multiple Locations](https://jobright.ai/jobs/info/6af559b9cbd2ee75d1560fbb?utm_campaign=1051&utm_source=git)** | Joliet, IL, United States | On Site | Dec 15 |
+| **[Grandir Solutions](https://grandir.live)** | **[Tech Sales Internship (Summer 2027)](https://jobright.ai/jobs/info/6b21b72ff16ddea9fb4c1ef5?utm_campaign=1051&utm_source=git)** | Madison, WI, United States | Remote | Dec 15 |
+| **[Sphere Entertainment Co.](https://www.sphereentertainmentco.com)** | **[Corporate Development - Summer 2027 Graduate Student Associate](https://jobright.ai/jobs/info/6b0ed6a78da39f9dd1b93616?utm_campaign=1051&utm_source=git)** | New York, NY, United States | On Site | Dec 15 |
+| **[Sentinel Technologies](https://sentinel.com)** | **[Sales Internship](https://jobright.ai/jobs/info/6ad78de367bec1d0d9c763eb?utm_campaign=1051&utm_source=git)** | Downers Grove, IL, United States | On Site | Dec 15 |
 | **[Vizient](https://www.vizientinc.com)** | **[2027 Summer Internship - Customer Experience Journey](https://jobright.ai/jobs/info/6af4e81dcd7be4db20d89873?utm_campaign=1051&utm_source=git)** | Irving, TX, United States | Hybrid | Dec 15 |
 | **[ADP](http://www.adp.com)** | **[Summer Sales Intern](https://jobright.ai/jobs/info/6b21ad241622c669628fd580?utm_campaign=1051&utm_source=git)** | Allentown, PA, United States | On Site | Dec 15 |
 | **[Dallas Mavericks](http://www.mavs.com)** | **[Corporate Partnership Business Development Intern](https://jobright.ai/jobs/info/6b21a8b43313803f2057fd6d?utm_campaign=1051&utm_source=git)** | Dallas, TX, United States | On Site | Dec 15 |
@@ -105,11 +123,11 @@ For a complete list, click the following sortable link below:
 | **[dumb.co](dumb.co)** | **[Customer Success Intern](https://jobright.ai/jobs/info/6b2166181622c669628f9bbe?utm_campaign=1051&utm_source=git)** | Washington, DC, United States | On Site | Dec 15 |
 | **[CaptiveAire Systems](http://captiveaire.com)** | **[Technical Sales Intern - Tampa](https://jobright.ai/jobs/info/6a8d2e32581f2d7bfdfe6da6?utm_campaign=1051&utm_source=git)** | Tampa, FL, United States | On Site | Dec 15 |
 | **[RBC](https://www.rbc.com)** | **[Relationship Manager, Business Markets Intern](https://jobright.ai/jobs/info/6b2159c93e9ec7da831094f8?utm_campaign=1051&utm_source=git)** | Lloydminster, AB, Canada | On Site | Dec 15 |
-| ↳ | **[Relationship Manager,  Business Markets Intern](https://jobright.ai/jobs/info/6b1c7c1eca2a1f46a5944f80?utm_campaign=1051&utm_source=git)** | Burlington, ON, Canada | On Site | Dec 15 |
 | ↳ | **[Relationship Manager - Business Markets Intern](https://jobright.ai/jobs/info/6b201c32cc9b43b09beb3b90?utm_campaign=1051&utm_source=git)** | Weyburn, SK, Canada | On Site | Dec 15 |
-| ↳ | **[Relationship Manager Business Markets Intern](https://jobright.ai/jobs/info/6b201c554ae9a950287bb970?utm_campaign=1051&utm_source=git)** | Yorkton, SK, Canada | On Site | Dec 15 |
+| ↳ | **[Relationship Manager,  Business Markets Intern](https://jobright.ai/jobs/info/6b1c7c1eca2a1f46a5944f80?utm_campaign=1051&utm_source=git)** | Burlington, ON, Canada | On Site | Dec 15 |
 | ↳ | **[Relationship Manager Intern, Business Markets](https://jobright.ai/jobs/info/6b1aeec833da2cbc90ec40ce?utm_campaign=1051&utm_source=git)** | Weyburn, SK, Canada | On Site | Dec 15 |
 | ↳ | **[Relationship Manager Business Markets Intern](https://jobright.ai/jobs/info/6b2159b6232bf49fe2e70a63?utm_campaign=1051&utm_source=git)** | Wood Buffalo, AB, Canada | On Site | Dec 15 |
+| ↳ | **[Relationship Manager Business Markets Intern](https://jobright.ai/jobs/info/6b201c554ae9a950287bb970?utm_campaign=1051&utm_source=git)** | Yorkton, SK, Canada | On Site | Dec 15 |
 | **[BorgWarner](http://www.borgwarner.com)** | **[Technical Business Development Intern (Year-Round)](https://jobright.ai/jobs/info/6acd1d45d113c967e3c7c33c?utm_campaign=1051&utm_source=git)** | Auburn Hills, MI, United States | On Site | Dec 15 |
 | **[Madison Square Garden Entertainment Corp.](https://www.msgentertainment.com/)** | **[Global Partnerships Sales - Summer 2027 Student Associate](https://jobright.ai/jobs/info/6b21619ef16ddea9fb4bdf50?utm_campaign=1051&utm_source=git)** | New York, NY, United States | On Site | Dec 15 |
 | **[Welch Fluorocarbon Inc.](http://www.welchfluorocarbon.com)** | **[Sales Internship - Summer 2027](https://jobright.ai/jobs/info/6ae90fd26c51033758f45e10?utm_campaign=1051&utm_source=git)** | Dover, NH, United States | On Site | Dec 15 |
@@ -138,23 +156,5 @@ For a complete list, click the following sortable link below:
 | ↳ | **[PT Retail Ops Intern - External](https://jobright.ai/jobs/info/6b214d27f16ddea9fb4bd53b?utm_campaign=1051&utm_source=git)** | York, ME, United States | On Site | Dec 15 |
 | ↳ | **[Retail Management Internship](https://jobright.ai/jobs/info/6b214d197f1a1669054cde5c?utm_campaign=1051&utm_source=git)** | Dexter, ME, United States | On Site | Dec 15 |
 | ↳ | **[Retail Management Internship](https://jobright.ai/jobs/info/6b214d173313803f2057bbb3?utm_campaign=1051&utm_source=git)** | Camden, ME, United States | On Site | Dec 15 |
-| ↳ | **[FT Retail Ops Intern Internal](https://jobright.ai/jobs/info/6b049f84b4933fb9f435f8d5?utm_campaign=1051&utm_source=git)** | Brewer, ME, United States | On Site | Dec 15 |
-| ↳ | **[FT Retail Ops Intern Internal](https://jobright.ai/jobs/info/6b049f6858147eafa299444a?utm_campaign=1051&utm_source=git)** | Presque Isle, ME, United States | On Site | Dec 15 |
-| ↳ | **[FT Retail Ops Intern Internal](https://jobright.ai/jobs/info/6b049f622d88b678f1177dcf?utm_campaign=1051&utm_source=git)** | Hampden, ME, United States | On Site | Dec 15 |
-| ↳ | **[FT Retail Ops Intern Internal](https://jobright.ai/jobs/info/6b049f6413646880439e38af?utm_campaign=1051&utm_source=git)** | Machias, ME, United States | On Site | Dec 15 |
-| ↳ | **[FT Retail Ops Intern Internal](https://jobright.ai/jobs/info/6b049f6558147eafa2994444?utm_campaign=1051&utm_source=git)** | Lincoln, ME, United States | On Site | Dec 15 |
-| ↳ | **[FT Retail Ops Intern Internal](https://jobright.ai/jobs/info/6b049f572d88b678f1177dc1?utm_campaign=1051&utm_source=git)** | Ellsworth, ME, United States | On Site | Dec 15 |
-| ↳ | **[FT Retail Ops Intern Internal](https://jobright.ai/jobs/info/6b049f66b4933fb9f435f8bc?utm_campaign=1051&utm_source=git)** | Caribou, ME, United States | On Site | Dec 15 |
-| ↳ | **[FT Retail Ops Intern Internal](https://jobright.ai/jobs/info/6b049f622d88b678f1177dd0?utm_campaign=1051&utm_source=git)** | Newport, ME, United States | On Site | Dec 15 |
-| ↳ | **[FT Retail Ops Intern Internal](https://jobright.ai/jobs/info/6b049f7a7bec27df08f928f9?utm_campaign=1051&utm_source=git)** | Old Town, ME, United States | On Site | Dec 15 |
-| ↳ | **[FT Retail Ops Intern Internal](https://jobright.ai/jobs/info/6b049f632d88b678f1177dd1?utm_campaign=1051&utm_source=git)** | Blue Hill, ME, United States | On Site | Dec 15 |
-| ↳ | **[FT Retail Ops Intern Internal](https://jobright.ai/jobs/info/6b049f762d88b678f1177ddc?utm_campaign=1051&utm_source=git)** | Houlton, ME, United States | On Site | Dec 15 |
 | ↳ | **[FT Retail Ops Intern Internal](https://jobright.ai/jobs/info/6b049f5b13646880439e389c?utm_campaign=1051&utm_source=git)** | Madawaska, ME, United States | On Site | Dec 15 |
-| ↳ | **[FT Retail Ops Intern Internal](https://jobright.ai/jobs/info/6b049f6f58147eafa299444f?utm_campaign=1051&utm_source=git)** | Bar Harbor, ME, United States | On Site | Dec 15 |
-| ↳ | **[FT Retail Ops Intern Internal](https://jobright.ai/jobs/info/6b049f6413646880439e38b0?utm_campaign=1051&utm_source=git)** | Bangor, ME, United States | On Site | Dec 15 |
-| ↳ | **[FT Retail Ops Intern Internal](https://jobright.ai/jobs/info/6b049f832d88b678f1177de9?utm_campaign=1051&utm_source=git)** | Bucksport, ME, United States | On Site | Dec 15 |
-| ↳ | **[FT Retail Ops Intern Internal](https://jobright.ai/jobs/info/6b049f827fd2e33bde09591a?utm_campaign=1051&utm_source=git)** | Fort Kent, ME, United States | On Site | Dec 15 |
-| **[United Rentals](http://www.unitedrentals.com)** | **[Sales Intern (Paid)](https://jobright.ai/jobs/info/6af783e0e3d8d612bf424558?utm_campaign=1051&utm_source=git)** | San Antonio, TX, United States | On Site | Dec 15 |
-| ↳ | **[Sales Intern (Paid)](https://jobright.ai/jobs/info/6b1aa56e8bc4b81ca059bdc4?utm_campaign=1051&utm_source=git)** | Omaha, NE, United States | On Site | Dec 15 |
-| ↳ | **[Sales Intern (Paid)](https://jobright.ai/jobs/info/6b10969cfb61782b6f9d0eef?utm_campaign=1051&utm_source=git)** | Earth City, MO, United States | On Site | Dec 15 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
