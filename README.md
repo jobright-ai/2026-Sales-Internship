@@ -57,6 +57,10 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[URGOOD](urgood.com)** | **[Creator Partnerships Intern](https://jobright.ai/jobs/info/6b247d2e426e3652083270a0?utm_campaign=1051&utm_source=git)** | Dallas, TX, United States | On Site | Dec 17 |
+| ↳ | **[Partnerships & Business Development Intern](https://jobright.ai/jobs/info/6b247d2ad32cd76f641e904e?utm_campaign=1051&utm_source=git)** | Dallas, TX, United States | On Site | Dec 17 |
+| **[The Buckle, Inc.](http://www.buckle.com)** | **[Sales and Management Intern](https://jobright.ai/jobs/info/6b22a473665b591caac3ada5?utm_campaign=1051&utm_source=git)** | Fresno, CA, United States | On Site | Dec 17 |
+| **[The Muthoot Group](http://www.muthootfinance.com/)** | **[Internship Trainee](https://jobright.ai/jobs/info/6b247b114f423626a864f6da?utm_campaign=1051&utm_source=git)** | Delhi, Ohio, United States | On Site | Dec 17 |
 | **[Pharmascience](http://www.pharmascience.com/)** | **[Global Business Development & Portfolio Intern - Next Generation Leaders (Summer 2027)](https://jobright.ai/jobs/info/6b244e12426e365208325c2c?utm_campaign=1051&utm_source=git)** | Montréal, QC, Canada | On Site | Dec 17 |
 | **[Tapestry](http://www.tapestry.com/)** | **[Coach Store Leadership Intern - Houston, TX](https://jobright.ai/jobs/info/6b2477d7426e365208326e7f?utm_campaign=1051&utm_source=git)** | Cypress, TX, United States | On Site | Dec 17 |
 | **[Dairy Farmers of America](https://www.dfamilk.com/)** | **[Winter 2026 Sales Support Intern](https://jobright.ai/jobs/info/6b245688e1324869ae9ff298?utm_campaign=1051&utm_source=git)** | Franklin, MA, United States | On Site | Dec 17 |
@@ -72,18 +76,19 @@ For a complete list, click the following sortable link below:
 | **[Jacksonville Jaguars](http://www.jaguars.com)** | **[Ticket Sales & Service, Intern](https://jobright.ai/jobs/info/6b24648079cb96bfd8bf2d96?utm_campaign=1051&utm_source=git)** | Jacksonville, FL, United States | On Site | Dec 17 |
 | **[Solenis](http://solenis.com/)** | **[Retail Account Representative - Intern](https://jobright.ai/jobs/info/6adc017646a8cabdc1ff5ef5?utm_campaign=1051&utm_source=git)** | Jacksonville, FL, United States | On Site | Dec 17 |
 | **[Deltek](http://www.deltek.com)** | **[Sales Development Intern](https://jobright.ai/jobs/info/6b24608179cb96bfd8bf2a99?utm_campaign=1051&utm_source=git)** | Herndon, VA, United States | On Site | Dec 17 |
+| **[GM Financial](https://www.gmfinancial.com/)** | **[Intern - Commercial Lending Services](https://jobright.ai/jobs/info/6b173164bacfefb9f725d57d?utm_campaign=1051&utm_source=git)** | Irving, TX, United States | Hybrid | Dec 17 |
 | **[Love's Travel Stops](http://www.loves.com)** | **[Retail Management Intern (West Memphis, AR - Summer 2027)](https://jobright.ai/jobs/info/6b244206155d4348d2e2d684?utm_campaign=1051&utm_source=git)** | West Memphis, AR, United States | On Site | Dec 17 |
-| **[RBC](https://www.rbc.com)** | **[Client Advisor](https://jobright.ai/jobs/info/6b2410ca4f423626a864be93?utm_campaign=1051&utm_source=git)** | Hamilton, ON, Canada | On Site | Dec 17 |
+| **[RBC](https://www.rbc.com)** | **[Client Advisor](https://jobright.ai/jobs/info/6b236f03d32cd76f641e3035?utm_campaign=1051&utm_source=git)** | Almonte, ON, Canada | On Site | Dec 17 |
+| ↳ | **[Client Advisor](https://jobright.ai/jobs/info/6b2410ca4f423626a864be93?utm_campaign=1051&utm_source=git)** | Hamilton, ON, Canada | On Site | Dec 17 |
 | ↳ | **[Client Advisor](https://jobright.ai/jobs/info/6b201c8c999440b862fdaa16?utm_campaign=1051&utm_source=git)** | Crystal City, MB, Canada | On Site | Dec 17 |
-| ↳ | **[Client Advisor](https://jobright.ai/jobs/info/6b236f03d32cd76f641e3035?utm_campaign=1051&utm_source=git)** | Almonte, ON, Canada | On Site | Dec 17 |
 | ↳ | **[Client Advisor Intern](https://jobright.ai/jobs/info/6b236efc426e365208320f51?utm_campaign=1051&utm_source=git)** | Milton, ON, Canada | On Site | Dec 17 |
+| ↳ | **[Client Advisor Intern](https://jobright.ai/jobs/info/6b2191fe3313803f2057ecde?utm_campaign=1051&utm_source=git)** | Windsor, ON, Canada | On Site | Dec 17 |
+| ↳ | **[Client Advisor Intern](https://jobright.ai/jobs/info/6b242ccee1324869ae9fdad6?utm_campaign=1051&utm_source=git)** | Kelowna, BC, Canada | On Site | Dec 17 |
+| ↳ | **[Client Advisor Intern](https://jobright.ai/jobs/info/6b1c2f7075a7562d0085bc96?utm_campaign=1051&utm_source=git)** | Rimouski, QC, Canada | On Site | Dec 17 |
+| ↳ | **[Client Advisor](https://jobright.ai/jobs/info/6b242cd9e1324869ae9fdadf?utm_campaign=1051&utm_source=git)** | Kitimat, BC, Canada | On Site | Dec 17 |
+| ↳ | **[Client Advisor Intern](https://jobright.ai/jobs/info/6b2159a07f1a1669054ce48f?utm_campaign=1051&utm_source=git)** | Sept-Îles, Quebec, Canada | On Site | Dec 17 |
 | ↳ | **[Client Advisor Intern](https://jobright.ai/jobs/info/6b242ce8155d4348d2e2ccb7?utm_campaign=1051&utm_source=git)** | Delta, British Columbia, Canada | On Site | Dec 17 |
 | ↳ | **[Client Advisor Intern](https://jobright.ai/jobs/info/6b11d3dbd9699dd7c0d8f1c7?utm_campaign=1051&utm_source=git)** | Baie-Comeau, Quebec, Canada | On Site | Dec 17 |
-| ↳ | **[Client Advisor Intern](https://jobright.ai/jobs/info/6b2191fe3313803f2057ecde?utm_campaign=1051&utm_source=git)** | Windsor, ON, Canada | On Site | Dec 17 |
-| ↳ | **[Client Advisor](https://jobright.ai/jobs/info/6b242cd9e1324869ae9fdadf?utm_campaign=1051&utm_source=git)** | Kitimat, BC, Canada | On Site | Dec 17 |
-| ↳ | **[Client Advisor Intern](https://jobright.ai/jobs/info/6b1c2f7075a7562d0085bc96?utm_campaign=1051&utm_source=git)** | Rimouski, QC, Canada | On Site | Dec 17 |
-| ↳ | **[Client Advisor Intern](https://jobright.ai/jobs/info/6b242ccee1324869ae9fdad6?utm_campaign=1051&utm_source=git)** | Kelowna, BC, Canada | On Site | Dec 17 |
-| ↳ | **[Client Advisor Intern](https://jobright.ai/jobs/info/6b2159a07f1a1669054ce48f?utm_campaign=1051&utm_source=git)** | Sept-Îles, Quebec, Canada | On Site | Dec 17 |
 | **[Landmark Credit Union](https://landmarkcu.com)** | **[Intern, Consumer Lending](https://jobright.ai/jobs/info/6b24061a79cb96bfd8bef715?utm_campaign=1051&utm_source=git)** | Brookfield, WI, United States | On Site | Dec 17 |
 | **[Glenmede](http://www.glenmede.com/)** | **[Wealth Planning Co-Op](https://jobright.ai/jobs/info/6b2458564f423626a864e80e?utm_campaign=1051&utm_source=git)** | Philadelphia, PA, United States | Hybrid | Dec 17 |
 | **[Grandir Solutions](https://grandir.live)** | **[Tech Sales Internship (Summer 2027)](https://jobright.ai/jobs/info/6b21b72ff16ddea9fb4c1ef5?utm_campaign=1051&utm_source=git)** | Madison, WI, United States | Remote | Dec 17 |
@@ -139,22 +144,17 @@ For a complete list, click the following sortable link below:
 | **[Climate Cooperative](https://www.carbify.io/)** | **[Sales Intern (Commission-Based, 3 Months, Remote) – Climate Cooperative](https://jobright.ai/jobs/info/6b240737e1324869ae9fc246?utm_campaign=1051&utm_source=git)** | United States | Remote | Dec 17 |
 | **[RBC](https://www.rbc.com)** | **[Senior Relationship Manager, Business Markets](https://jobright.ai/jobs/info/6b23fcfe4f423626a864b310?utm_campaign=1051&utm_source=git)** | London, ON, Canada | On Site | Dec 17 |
 | **[Eagle Business Credit](http://www.eaglebusinesscredit.com/)** | **[Sales Internship (May 2027)](https://jobright.ai/jobs/info/6b1c33bc4818b9566e318ee1?utm_campaign=1051&utm_source=git)** | Woodstock, GA, United States | On Site | Dec 17 |
+| **[Susquehanna International Group](https://www.sig.com)** | **[Research Sales Internship: Summer 2027](https://jobright.ai/jobs/info/6b22ba0693b485be5433ffcc?utm_campaign=1051&utm_source=git)** | New York, NY, United States | On Site | Dec 17 |
 | **[Enterprise](https://www.enterprise.com)** | **[Summer 2027 Truck Rental Sales Account Specialist Internship - Seattle](https://jobright.ai/jobs/info/6a96ad4cb22f636c81413722?utm_campaign=1051&utm_source=git)** | Seattle, WA, United States | On Site | Dec 17 |
 | **[IBM](http://www.ibm.com)** | **[IBM Quantum Sales Intern 2027](https://jobright.ai/jobs/info/6ab15f01f9692ca98b04927f?utm_campaign=1051&utm_source=git)** | Yorktown Heights, NY, United States | On Site | Dec 17 |
 | **[Community Impact](https://communityimpact.com)** | **[Sales Intern - Spring Semester](https://jobright.ai/jobs/info/6b245d72e1324869ae9ff497?utm_campaign=1051&utm_source=git)** | Frisco, TX, United States | On Site | Dec 17 |
-| **[D.R. Horton](http://drhorton.com)** | **[Summer 2027 Sales Intern](https://jobright.ai/jobs/info/6ad79a0454bbabbab0700146?utm_campaign=1051&utm_source=git)** | Ankeny, IA, United States | On Site | Dec 17 |
-| ↳ | **[Summer 2027 Sales and Marketing Intern](https://jobright.ai/jobs/info/6aa186da500b01124c77d11e?utm_campaign=1051&utm_source=git)** | Edmond, OK, United States | On Site | Dec 17 |
-| ↳ | **[Summer 2027 Sales Intern](https://jobright.ai/jobs/info/6b00d8f90ae14188d58c1e66?utm_campaign=1051&utm_source=git)** | Tampa, FL, United States | On Site | Dec 17 |
-| ↳ | **[Summer 2027 Sales & Marketing Intern](https://jobright.ai/jobs/info/6a9b0b07d5ff1f3f1c39d58e?utm_campaign=1051&utm_source=git)** | Sewickley, PA, United States | On Site | Dec 17 |
-| ↳ | **[Summer 2027 Sales Intern](https://jobright.ai/jobs/info/6b00d90aaf6fea8c089b4eda?utm_campaign=1051&utm_source=git)** | Charlotte, NC, United States | On Site | Dec 17 |
+| **[D.R. Horton](http://drhorton.com)** | **[Summer 2027 Sales & Marketing Intern](https://jobright.ai/jobs/info/6a9b0b07d5ff1f3f1c39d58e?utm_campaign=1051&utm_source=git)** | Sewickley, PA, United States | On Site | Dec 17 |
 | ↳ | **[Summer 2027 Sales Intern](https://jobright.ai/jobs/info/6aa08f5d500b01124c779c74?utm_campaign=1051&utm_source=git)** | Huntsville, AL, United States | On Site | Dec 17 |
+| ↳ | **[Summer 2027 Sales Intern](https://jobright.ai/jobs/info/6ad79a0454bbabbab0700146?utm_campaign=1051&utm_source=git)** | Ankeny, IA, United States | On Site | Dec 17 |
 | ↳ | **[Summer 2027 Sales Intern](https://jobright.ai/jobs/info/6ab2b8d31508734c1530b8ec?utm_campaign=1051&utm_source=git)** | Mason, OH, United States | On Site | Dec 17 |
+| ↳ | **[Summer 2027 Sales Intern](https://jobright.ai/jobs/info/6b00d963f6ef85c61a50d28f?utm_campaign=1051&utm_source=git)** | Charlotte, NC, United States | On Site | Dec 17 |
+| ↳ | **[Summer 2027 Sales Intern](https://jobright.ai/jobs/info/6b00d8f90ae14188d58c1e66?utm_campaign=1051&utm_source=git)** | Tampa, FL, United States | On Site | Dec 17 |
+| ↳ | **[Summer 2027 Sales and Marketing Intern](https://jobright.ai/jobs/info/6aa186da500b01124c77d11e?utm_campaign=1051&utm_source=git)** | Edmond, OK, United States | On Site | Dec 17 |
 | **[Galaxy](https://www.galaxy.com)** | **[2027 Sales and Trading Internships - NYC](https://jobright.ai/jobs/info/6aea1fb11ba298c77776fb16?utm_campaign=1051&utm_source=git)** | New York City, NY, United States | On Site | Dec 17 |
 | **[StandardAero](http://www.standardaero.com)** | **[Account and Program Management Intern](https://jobright.ai/jobs/info/6aea3d734f991d64376cc0b5?utm_campaign=1051&utm_source=git)** | San Antonio, TX, United States | On Site | Dec 17 |
-| **[Linde](https://www.linde.com/)** | **[Sales Internship](https://jobright.ai/jobs/info/6aa4971b8275e3a211760f50?utm_campaign=1051&utm_source=git)** | Pittsburg, CA, United States | On Site | Dec 17 |
-| **[First Citizens Bank](http://www.firstcitizens.com)** | **[Relationship Manager (Sales) - Corporate Internship](https://jobright.ai/jobs/info/6aea298d897466e69e31c2b9?utm_campaign=1051&utm_source=git)** | Portsmouth, NH, United States | Hybrid | Dec 17 |
-| **[The Leading Hotels of the World](https://www.lhw.com/)** | **[Membership Development Intern](https://jobright.ai/jobs/info/6aeb9939fbe13dfb53df5a35?utm_campaign=1051&utm_source=git)** | New York, NY, United States | Hybrid | Dec 17 |
-| **[Daktronics](http://www.daktronics.com/en-us)** | **[Sales Intern](https://jobright.ai/jobs/info/6b2185283313803f2057e131?utm_campaign=1051&utm_source=git)** | Brookings, SD, United States | Hybrid | Dec 17 |
-| **[CHS Inc.](https://www.chsinc.com)** | **[Agronomy Sales/Operations Intern](https://jobright.ai/jobs/info/6b23f471e1324869ae9fbac2?utm_campaign=1051&utm_source=git)** | Valley City, ND, United States | On Site | Dec 17 |
-| **[LTM](https://www.ltm.com)** | **[Business Development Intern](https://jobright.ai/jobs/info/6b23f3bd4f423626a864af47?utm_campaign=1051&utm_source=git)** | Milwaukee, WI, United States | On Site | Dec 17 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
