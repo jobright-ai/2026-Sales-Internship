@@ -57,10 +57,15 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
-| **[C.H. Robinson](http://www.chrobinson.com)** | **[Intern - Capacity Portfolio Representative Summer 2027](https://jobright.ai/jobs/info/6b368b336887318a209d0779?utm_campaign=1051&utm_source=git)** | Sartell, MN, United States | On Site | Dec 31 |
+| **[Bimbo Bakeries USA](https://bimbobakeriesusa.com)** | **[Sales Intern](https://jobright.ai/jobs/info/6acd8642e7a1d93332112024?utm_campaign=1051&utm_source=git)** | Wilmington, MA, United States | On Site | Dec 31 |
+| **[Sentinel K9](www.sentinelk9.net)** | **[Sales And Marketing Intern](https://jobright.ai/jobs/info/6b368dff2b2a00ec06fcce3b?utm_campaign=1051&utm_source=git)** | Fort Worth, TX, United States | Hybrid | Dec 31 |
+| **[McKee Foods Corporation](http://www.mckeefoods.com/)** | **[Retail & Operations Community College Intern](https://jobright.ai/jobs/info/6b367d8658d1f681241529a0?utm_campaign=1051&utm_source=git)** | Collegedale, TN, United States | On Site | Dec 31 |
+| **[Kroger](https://www.thekrogerco.com/)** | **[PHARMACY INTERN-CINCINNATI](https://jobright.ai/jobs/info/6946bc6e7d506e3808f21c10?utm_campaign=1051&utm_source=git)** | 11310 Cornell Park Dr, Blue Ash, OH, 45242, US | On Site | Dec 31 |
+| **[Giorgio Armani](http://www.armani.com)** | **[Intern - CRM, Data](https://jobright.ai/jobs/info/6b1b6800cff1146cbfb4bc85?utm_campaign=1051&utm_source=git)** | New York, NY, United States | On Site | Dec 31 |
 | **[Gallagher](https://www.ajg.com/)** | **[Canada Internship - Sales](https://jobright.ai/jobs/info/6b368b022b2a00ec06fccd32?utm_campaign=1051&utm_source=git)** | New Glasgow, NS, Canada | On Site | Dec 31 |
 | ↳ | **[Canada Internship - Sales](https://jobright.ai/jobs/info/6b368af26887318a209d0761?utm_campaign=1051&utm_source=git)** | Markham, ON, Canada | On Site | Dec 31 |
 | ↳ | **[Canada Internship - Sales](https://jobright.ai/jobs/info/6b368ae92b2a00ec06fccd26?utm_campaign=1051&utm_source=git)** | Calgary, AB, Canada | On Site | Dec 31 |
+| **[Bimbo Bakeries USA](https://bimbobakeriesusa.com)** | **[Sales Intern](https://jobright.ai/jobs/info/6acd864dddd23cce28a12b54?utm_campaign=1051&utm_source=git)** | Ankeny, IA, United States | On Site | Dec 31 |
 | **[Talbots](http://www.talbots.com)** | **[Sales Associate](https://jobright.ai/jobs/info/6b04bf6db4933fb9f4360f4e?utm_campaign=1051&utm_source=git)** | Columbia, SC, United States | On Site | Dec 31 |
 | **[High Companies](https://www.high.net/)** | **[Business & Sales Intern](https://jobright.ai/jobs/info/6b367b4a6887318a209d021f?utm_campaign=1051&utm_source=git)** | Lancaster, PA, United States | On Site | Dec 31 |
 | **[Lotus Sales](www.lotussales.co)** | **[Paid Summer Sales Internship - No Experience + Training](https://jobright.ai/jobs/info/6b3680d54d43cd23618ce26e?utm_campaign=1051&utm_source=git)** | Fort Pierce, FL, United States | On Site | Dec 31 |
@@ -70,8 +75,8 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Paid Summer Sales Internship - No Experience + Training](https://jobright.ai/jobs/info/6b3680b2dc2f7ffbf87d8096?utm_campaign=1051&utm_source=git)** | Cortlandt, NY, United States | On Site | Dec 31 |
 | ↳ | **[Paid Summer Sales Internship - No Experience + Training](https://jobright.ai/jobs/info/6b3680ae58d1f68124152aa0?utm_campaign=1051&utm_source=git)** | Abilene, TX, United States | On Site | Dec 31 |
 | ↳ | **[Paid Summer Sales Internship - No Experience + Training](https://jobright.ai/jobs/info/6b3680ad2b2a00ec06fcc9c3?utm_campaign=1051&utm_source=git)** | Madera, CA, United States | On Site | Dec 31 |
-| ↳ | **[Paid Summer Sales Internship - No Experience + Training](https://jobright.ai/jobs/info/6b3680aa6887318a209d039b?utm_campaign=1051&utm_source=git)** | San Mateo, CA, United States | On Site | Dec 31 |
 | ↳ | **[Paid Summer Sales Internship - No Experience + Training](https://jobright.ai/jobs/info/6b3680aa2b2a00ec06fcc9c2?utm_campaign=1051&utm_source=git)** | Utica, NY, United States | On Site | Dec 31 |
+| ↳ | **[Paid Summer Sales Internship - No Experience + Training](https://jobright.ai/jobs/info/6b3680aa6887318a209d039b?utm_campaign=1051&utm_source=git)** | San Mateo, CA, United States | On Site | Dec 31 |
 | ↳ | **[Paid Summer Sales Internship - No Experience + Training](https://jobright.ai/jobs/info/6b3680a94d43cd23618ce25f?utm_campaign=1051&utm_source=git)** | Piscataway, NJ, United States | On Site | Dec 31 |
 | ↳ | **[Paid Summer Sales Internship - No Experience + Training](https://jobright.ai/jobs/info/6b3680a9d5e448a481eb7c88?utm_campaign=1051&utm_source=git)** | Downey, CA, United States | On Site | Dec 31 |
 | ↳ | **[Paid Summer Sales Internship - No Experience + Training](https://jobright.ai/jobs/info/6b3680a3dc2f7ffbf87d8092?utm_campaign=1051&utm_source=git)** | Encinitas, California, United States | On Site | Dec 31 |
@@ -80,6 +85,7 @@ For a complete list, click the following sortable link below:
 | **[Orrstown Bank](http://orrstown.com)** | **[Intern- IT - Sales Force Product Dept.](https://jobright.ai/jobs/info/6b3672572b2a00ec06fcc694?utm_campaign=1051&utm_source=git)** | Harrisburg, PA, United States | On Site | Dec 31 |
 | **[Mars](https://www.mars.com)** | **[Summer 2027 Mars Snacking Sales Internship](https://jobright.ai/jobs/info/6b1a127b3323ac5e829eb7d1?utm_campaign=1051&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 31 |
 | **[Trace3](http://trace3.com)** | **[Sales Development Representative Intern](https://jobright.ai/jobs/info/6afdd6a8f3e7976cc610931b?utm_campaign=1051&utm_source=git)** | Colorado Springs, CO, United States | On Site | Dec 31 |
+| **[Boomerang](https://theboomerangpartners.com/)** | **[Sales Intern](https://jobright.ai/jobs/info/6b3697afdc2f7ffbf87d868d?utm_campaign=1051&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 31 |
 | **[BrandSafway](https://www.brandsafway.com/)** | **[Intern, Sales](https://jobright.ai/jobs/info/6afc9e0694232f5ac42cfe47?utm_campaign=1051&utm_source=git)** | Chicago, IL, United States | On Site | Dec 31 |
 | **[Townsquare Media](http://townsquaremedia.com)** | **[Sales Internship, Townsquare Media Group – Boise](https://jobright.ai/jobs/info/6b366a77d5e448a481eb77f9?utm_campaign=1051&utm_source=git)** | Boise, ID, United States | On Site | Dec 31 |
 | **[Bimbo Bakeries USA](https://bimbobakeriesusa.com)** | **[Foodservice Sales Intern](https://jobright.ai/jobs/info/6ac7e9c6fcdafb60c6a4695b?utm_campaign=1051&utm_source=git)** | Irving, TX, United States | On Site | Dec 31 |
@@ -87,54 +93,54 @@ For a complete list, click the following sortable link below:
 | **[Lotus Sales](www.lotussales.co)** | **[Paid Summer Sales Internship - No Experience + Training](https://jobright.ai/jobs/info/6b36648d58d1f681241524be?utm_campaign=1051&utm_source=git)** | Malibu, CA, United States | On Site | Dec 31 |
 | ↳ | **[Paid Summer Sales Internship - No Experience + Training](https://jobright.ai/jobs/info/6b36648bd5e448a481eb76c3?utm_campaign=1051&utm_source=git)** | Deptford Township, NJ, United States | On Site | Dec 31 |
 | ↳ | **[Paid Summer Sales Internship - No Experience + Training](https://jobright.ai/jobs/info/6b36648a2b2a00ec06fcc353?utm_campaign=1051&utm_source=git)** | Le Ray, NY, United States | On Site | Dec 31 |
-| ↳ | **[Paid Summer Sales Internship - No Experience + Training](https://jobright.ai/jobs/info/6b3664822b2a00ec06fcc34e?utm_campaign=1051&utm_source=git)** | North Bergen, NJ, United States | On Site | Dec 31 |
 | ↳ | **[Paid Summer Sales Internship - No Experience + Training](https://jobright.ai/jobs/info/6b3664824d43cd23618cdc7d?utm_campaign=1051&utm_source=git)** | Sarasota, FL, United States | On Site | Dec 31 |
-| ↳ | **[Paid Summer Sales Internship - No Experience + Training](https://jobright.ai/jobs/info/6b3664814d43cd23618cdc78?utm_campaign=1051&utm_source=git)** | Palmdale, CA, United States | On Site | Dec 31 |
-| ↳ | **[Paid Summer Sales Internship - No Experience + Training](https://jobright.ai/jobs/info/6b36648158d1f681241524b7?utm_campaign=1051&utm_source=git)** | South Miami Heights, FL, United States | On Site | Dec 31 |
-| ↳ | **[Paid Summer Sales Internship - No Experience + Training](https://jobright.ai/jobs/info/6b366481dc2f7ffbf87d7a63?utm_campaign=1051&utm_source=git)** | Pembroke Pines, FL, United States | On Site | Dec 31 |
-| ↳ | **[Paid Summer Sales Internship - No Experience + Training](https://jobright.ai/jobs/info/6b3664814d43cd23618cdc79?utm_campaign=1051&utm_source=git)** | Jefferson City, MO, United States | On Site | Dec 31 |
-| ↳ | **[Paid Summer Sales Internship - No Experience + Training](https://jobright.ai/jobs/info/6b36648158d1f681241524b9?utm_campaign=1051&utm_source=git)** | Galveston, TX, United States | On Site | Dec 31 |
-| ↳ | **[Paid Summer Sales Internship - No Experience + Training](https://jobright.ai/jobs/info/6b3664814d43cd23618cdc77?utm_campaign=1051&utm_source=git)** | Beaufort, SC, United States | On Site | Dec 31 |
-| ↳ | **[Paid Summer Sales Internship - No Experience + Training](https://jobright.ai/jobs/info/6b3664812b2a00ec06fcc34d?utm_campaign=1051&utm_source=git)** | Merced, CA, United States | On Site | Dec 31 |
-| ↳ | **[Paid Summer Sales Internship - No Experience + Training](https://jobright.ai/jobs/info/6b3664814d43cd23618cdc7a?utm_campaign=1051&utm_source=git)** | Coral Gables, FL, United States | On Site | Dec 31 |
-| ↳ | **[Paid Summer Sales Internship - No Experience + Training](https://jobright.ai/jobs/info/6b3664814d43cd23618cdc7c?utm_campaign=1051&utm_source=git)** | Spartanburg, SC, United States | On Site | Dec 31 |
-| ↳ | **[Paid Summer Sales Internship - No Experience + Training](https://jobright.ai/jobs/info/6b366481dc2f7ffbf87d7a64?utm_campaign=1051&utm_source=git)** | Myrtle Beach, SC, United States | On Site | Dec 31 |
+| ↳ | **[Paid Summer Sales Internship - No Experience + Training](https://jobright.ai/jobs/info/6b3664822b2a00ec06fcc34e?utm_campaign=1051&utm_source=git)** | North Bergen, NJ, United States | On Site | Dec 31 |
 | ↳ | **[Paid Summer Sales Internship - No Experience + Training](https://jobright.ai/jobs/info/6b366481d5e448a481eb76be?utm_campaign=1051&utm_source=git)** | Binghamton, NY, United States | On Site | Dec 31 |
+| ↳ | **[Paid Summer Sales Internship - No Experience + Training](https://jobright.ai/jobs/info/6b3664814d43cd23618cdc7c?utm_campaign=1051&utm_source=git)** | Spartanburg, SC, United States | On Site | Dec 31 |
+| ↳ | **[Paid Summer Sales Internship - No Experience + Training](https://jobright.ai/jobs/info/6b3664814d43cd23618cdc77?utm_campaign=1051&utm_source=git)** | Beaufort, SC, United States | On Site | Dec 31 |
+| ↳ | **[Paid Summer Sales Internship - No Experience + Training](https://jobright.ai/jobs/info/6b366481dc2f7ffbf87d7a63?utm_campaign=1051&utm_source=git)** | Pembroke Pines, FL, United States | On Site | Dec 31 |
+| ↳ | **[Paid Summer Sales Internship - No Experience + Training](https://jobright.ai/jobs/info/6b36648158d1f681241524b9?utm_campaign=1051&utm_source=git)** | Galveston, TX, United States | On Site | Dec 31 |
+| ↳ | **[Paid Summer Sales Internship - No Experience + Training](https://jobright.ai/jobs/info/6b366481dc2f7ffbf87d7a64?utm_campaign=1051&utm_source=git)** | Myrtle Beach, SC, United States | On Site | Dec 31 |
 | ↳ | **[Paid Summer Sales Internship - No Experience + Training](https://jobright.ai/jobs/info/6b3664814d43cd23618cdc7b?utm_campaign=1051&utm_source=git)** | Mason, OH, United States | On Site | Dec 31 |
-| ↳ | **[Paid Summer Sales Internship - No Experience + Training](https://jobright.ai/jobs/info/6b366480d5e448a481eb76bd?utm_campaign=1051&utm_source=git)** | Marlboro, NJ, United States | On Site | Dec 31 |
-| ↳ | **[Paid Summer Sales Internship - No Experience + Training](https://jobright.ai/jobs/info/6b366480dc2f7ffbf87d7a62?utm_campaign=1051&utm_source=git)** | The Hammocks, FL, United States | On Site | Dec 31 |
-| ↳ | **[Paid Summer Sales Internship - No Experience + Training](https://jobright.ai/jobs/info/6b3664806887318a209cfd99?utm_campaign=1051&utm_source=git)** | Spring, TX, United States | On Site | Dec 31 |
-| ↳ | **[Paid Summer Sales Internship - No Experience + Training](https://jobright.ai/jobs/info/6b3664802b2a00ec06fcc34c?utm_campaign=1051&utm_source=git)** | Galloway, NJ, United States | On Site | Dec 31 |
-| ↳ | **[Paid Summer Sales Internship - No Experience + Training](https://jobright.ai/jobs/info/6b366480dc2f7ffbf87d7a5f?utm_campaign=1051&utm_source=git)** | Ceres, California, United States | On Site | Dec 31 |
-| ↳ | **[Paid Summer Sales Internship - No Experience + Training](https://jobright.ai/jobs/info/6b366480dc2f7ffbf87d7a61?utm_campaign=1051&utm_source=git)** | Mount Laurel, NJ, United States | On Site | Dec 31 |
+| ↳ | **[Paid Summer Sales Internship - No Experience + Training](https://jobright.ai/jobs/info/6b36648158d1f681241524b7?utm_campaign=1051&utm_source=git)** | South Miami Heights, FL, United States | On Site | Dec 31 |
+| ↳ | **[Paid Summer Sales Internship - No Experience + Training](https://jobright.ai/jobs/info/6b3664814d43cd23618cdc79?utm_campaign=1051&utm_source=git)** | Jefferson City, MO, United States | On Site | Dec 31 |
+| ↳ | **[Paid Summer Sales Internship - No Experience + Training](https://jobright.ai/jobs/info/6b3664812b2a00ec06fcc34d?utm_campaign=1051&utm_source=git)** | Merced, CA, United States | On Site | Dec 31 |
+| ↳ | **[Paid Summer Sales Internship - No Experience + Training](https://jobright.ai/jobs/info/6b3664814d43cd23618cdc78?utm_campaign=1051&utm_source=git)** | Palmdale, CA, United States | On Site | Dec 31 |
+| ↳ | **[Paid Summer Sales Internship - No Experience + Training](https://jobright.ai/jobs/info/6b3664814d43cd23618cdc7a?utm_campaign=1051&utm_source=git)** | Coral Gables, FL, United States | On Site | Dec 31 |
 | ↳ | **[Paid Summer Sales Internship - No Experience + Training](https://jobright.ai/jobs/info/6b366480dc2f7ffbf87d7a5e?utm_campaign=1051&utm_source=git)** | Round Rock, TX, United States | On Site | Dec 31 |
 | ↳ | **[Paid Summer Sales Internship - No Experience + Training](https://jobright.ai/jobs/info/6b3664802b2a00ec06fcc34b?utm_campaign=1051&utm_source=git)** | Salinas, CA, United States | On Site | Dec 31 |
 | ↳ | **[Paid Summer Sales Internship - No Experience + Training](https://jobright.ai/jobs/info/6b36648058d1f681241524b6?utm_campaign=1051&utm_source=git)** | Alafaya, FL, United States | On Site | Dec 31 |
 | ↳ | **[Paid Summer Sales Internship - No Experience + Training](https://jobright.ai/jobs/info/6b366480dc2f7ffbf87d7a60?utm_campaign=1051&utm_source=git)** | San Leandro, CA, United States | On Site | Dec 31 |
-| **[Bimbo Bakeries USA](https://bimbobakeriesusa.com)** | **[Revenue Growth Management Intern](https://jobright.ai/jobs/info/6b00df3da512f514bbde123f?utm_campaign=1051&utm_source=git)** | Irving, TX, United States | On Site | Dec 31 |
+| ↳ | **[Paid Summer Sales Internship - No Experience + Training](https://jobright.ai/jobs/info/6b3664806887318a209cfd99?utm_campaign=1051&utm_source=git)** | Spring, TX, United States | On Site | Dec 31 |
+| ↳ | **[Paid Summer Sales Internship - No Experience + Training](https://jobright.ai/jobs/info/6b3664802b2a00ec06fcc34c?utm_campaign=1051&utm_source=git)** | Galloway, NJ, United States | On Site | Dec 31 |
+| ↳ | **[Paid Summer Sales Internship - No Experience + Training](https://jobright.ai/jobs/info/6b366480dc2f7ffbf87d7a62?utm_campaign=1051&utm_source=git)** | The Hammocks, FL, United States | On Site | Dec 31 |
+| ↳ | **[Paid Summer Sales Internship - No Experience + Training](https://jobright.ai/jobs/info/6b366480dc2f7ffbf87d7a5f?utm_campaign=1051&utm_source=git)** | Ceres, California, United States | On Site | Dec 31 |
+| ↳ | **[Paid Summer Sales Internship - No Experience + Training](https://jobright.ai/jobs/info/6b366480d5e448a481eb76bd?utm_campaign=1051&utm_source=git)** | Marlboro, NJ, United States | On Site | Dec 31 |
+| ↳ | **[Paid Summer Sales Internship - No Experience + Training](https://jobright.ai/jobs/info/6b366480dc2f7ffbf87d7a61?utm_campaign=1051&utm_source=git)** | Mount Laurel, NJ, United States | On Site | Dec 31 |
+| **[Bimbo Bakeries USA](https://bimbobakeriesusa.com)** | **[Revenue Growth Management Intern](https://jobright.ai/jobs/info/6b00d24bdf73191d2e6aef7e?utm_campaign=1051&utm_source=git)** | Irving, TX, United States | On Site | Dec 31 |
 | **[iCapital](https://icapital.com)** | **[iCapital Marketplace - Summer 2027 Intern](https://jobright.ai/jobs/info/6afe1777f3e7976cc610bd4c?utm_campaign=1051&utm_source=git)** | New York, NY, United States | On Site | Dec 31 |
 | ↳ | **[Business Solutions - Summer 2027 Intern](https://jobright.ai/jobs/info/6b1ab9bbe958dcd034884675?utm_campaign=1051&utm_source=git)** | New York, NY, United States | On Site | Dec 31 |
 | **[Dialectica](https://www.dialectica.io/)** | **[2027 Summer Analyst Program - Client Service Team (Montreal, In-Office)](https://jobright.ai/jobs/info/6afc5ade07bef169f50009c5?utm_campaign=1051&utm_source=git)** | Montréal, Quebec, Canada | On Site | Dec 31 |
 | **[The Manitowoc Company](http://www.manitowoc.com/)** | **[Intern - Aftermarket](https://jobright.ai/jobs/info/6ae1081867c31ab34899fc99?utm_campaign=1051&utm_source=git)** | Greencastle, PA, United States | On Site | Dec 31 |
 | **[ACT Group](https://www.actgroup.com)** | **[Sales & Trading Summer Intern](https://jobright.ai/jobs/info/6ac5147c4ac55253f5d745b5?utm_campaign=1051&utm_source=git)** | New York, NY, United States | On Site | Dec 31 |
-| **[Hannaford Supermarkets](https://www.hannaford.com/)** | **[PT Retail Ops Intern - Internal](https://jobright.ai/jobs/info/6b049f607bec27df08f928e5?utm_campaign=1051&utm_source=git)** | Blue Hill, ME, United States | On Site | Dec 31 |
-| ↳ | **[PT Retail Ops Intern - Internal](https://jobright.ai/jobs/info/6b049f5d7fd2e33bde0958ec?utm_campaign=1051&utm_source=git)** | Madawaska, ME, United States | On Site | Dec 31 |
+| **[Hannaford Supermarkets](https://www.hannaford.com/)** | **[PT Retail Ops Intern - Internal](https://jobright.ai/jobs/info/6b049f6f58147eafa2994451?utm_campaign=1051&utm_source=git)** | Fort Kent, ME, United States | On Site | Dec 31 |
+| ↳ | **[PT Retail Ops Intern - Internal](https://jobright.ai/jobs/info/6b049f797bec27df08f928f6?utm_campaign=1051&utm_source=git)** | Old Town, ME, United States | On Site | Dec 31 |
 | ↳ | **[PT Retail Ops Intern - Internal](https://jobright.ai/jobs/info/6b049f832d88b678f1177de8?utm_campaign=1051&utm_source=git)** | Lincoln, ME, United States | On Site | Dec 31 |
-| ↳ | **[PT Retail Ops Intern - Internal](https://jobright.ai/jobs/info/6b049f952d88b678f1177dfe?utm_campaign=1051&utm_source=git)** | Ellsworth, ME, United States | On Site | Dec 31 |
-| ↳ | **[PT Retail Ops Intern - Internal](https://jobright.ai/jobs/info/6b049f6213646880439e38a8?utm_campaign=1051&utm_source=git)** | Bucksport, ME, United States | On Site | Dec 31 |
+| ↳ | **[PT Retail Ops Intern - Internal](https://jobright.ai/jobs/info/6b049f7913646880439e38d1?utm_campaign=1051&utm_source=git)** | Millinocket, ME, United States | On Site | Dec 31 |
+| ↳ | **[PT Retail Ops Intern - Internal](https://jobright.ai/jobs/info/6b049f5758147eafa299442d?utm_campaign=1051&utm_source=git)** | Machias, ME, United States | On Site | Dec 31 |
+| ↳ | **[PT Retail Ops Intern - Internal](https://jobright.ai/jobs/info/6b049f5f58147eafa2994438?utm_campaign=1051&utm_source=git)** | Caribou, ME, United States | On Site | Dec 31 |
 | ↳ | **[PT Retail Ops Intern - Internal](https://jobright.ai/jobs/info/6b049f86b4933fb9f435f8d6?utm_campaign=1051&utm_source=git)** | Bangor, ME, United States | On Site | Dec 31 |
-| ↳ | **[PT Retail Ops Intern - Internal](https://jobright.ai/jobs/info/6b049f6f58147eafa2994451?utm_campaign=1051&utm_source=git)** | Fort Kent, ME, United States | On Site | Dec 31 |
 | ↳ | **[PT Retail Ops Intern - Internal](https://jobright.ai/jobs/info/6b049f627fd2e33bde0958f4?utm_campaign=1051&utm_source=git)** | Hampden, ME, United States | On Site | Dec 31 |
-| ↳ | **[PT Retail Ops Intern - Internal](https://jobright.ai/jobs/info/6b049f6158147eafa299443e?utm_campaign=1051&utm_source=git)** | Presque Isle, ME, United States | On Site | Dec 31 |
 | ↳ | **[PT Retail Ops Intern - Internal](https://jobright.ai/jobs/info/6b1a0bdd35e133e07b9c05b1?utm_campaign=1051&utm_source=git)** | Saratoga Springs, NY, United States | On Site | Dec 31 |
 | ↳ | **[PT Retail Ops Intern - Internal](https://jobright.ai/jobs/info/6b049f6d2d88b678f1177dd7?utm_campaign=1051&utm_source=git)** | Bar Harbor, ME, United States | On Site | Dec 31 |
-| ↳ | **[PT Retail Ops Intern - Internal](https://jobright.ai/jobs/info/6b049f787bec27df08f928f5?utm_campaign=1051&utm_source=git)** | Houlton, ME, United States | On Site | Dec 31 |
-| ↳ | **[PT Retail Ops Intern - Internal](https://jobright.ai/jobs/info/6b049f5f58147eafa2994438?utm_campaign=1051&utm_source=git)** | Caribou, ME, United States | On Site | Dec 31 |
-| ↳ | **[PT Retail Ops Intern - Internal](https://jobright.ai/jobs/info/6b049f5758147eafa299442d?utm_campaign=1051&utm_source=git)** | Machias, ME, United States | On Site | Dec 31 |
-| ↳ | **[PT Retail Ops Intern - Internal](https://jobright.ai/jobs/info/6b049f822d88b678f1177de6?utm_campaign=1051&utm_source=git)** | Brewer, ME, United States | On Site | Dec 31 |
-| ↳ | **[PT Retail Ops Intern - Internal](https://jobright.ai/jobs/info/6b049f7913646880439e38d1?utm_campaign=1051&utm_source=git)** | Millinocket, ME, United States | On Site | Dec 31 |
-| ↳ | **[PT Retail Ops Intern - Internal](https://jobright.ai/jobs/info/6b049f797bec27df08f928f6?utm_campaign=1051&utm_source=git)** | Old Town, ME, United States | On Site | Dec 31 |
+| ↳ | **[PT Retail Ops Intern - Internal](https://jobright.ai/jobs/info/6b049f6158147eafa299443e?utm_campaign=1051&utm_source=git)** | Presque Isle, ME, United States | On Site | Dec 31 |
+| ↳ | **[PT Retail Ops Intern - Internal](https://jobright.ai/jobs/info/6b049f607bec27df08f928e5?utm_campaign=1051&utm_source=git)** | Blue Hill, ME, United States | On Site | Dec 31 |
+| ↳ | **[PT Retail Ops Intern - Internal](https://jobright.ai/jobs/info/6b049f952d88b678f1177dfe?utm_campaign=1051&utm_source=git)** | Ellsworth, ME, United States | On Site | Dec 31 |
+| ↳ | **[PT Retail Ops Intern - Internal](https://jobright.ai/jobs/info/6b049f5d7fd2e33bde0958ec?utm_campaign=1051&utm_source=git)** | Madawaska, ME, United States | On Site | Dec 31 |
 | ↳ | **[PT Retail Ops Intern - Internal](https://jobright.ai/jobs/info/6b07426b6c5083822fdc8322?utm_campaign=1051&utm_source=git)** | Concord, NH, United States | On Site | Dec 31 |
+| ↳ | **[PT Retail Ops Intern - Internal](https://jobright.ai/jobs/info/6b049f787bec27df08f928f5?utm_campaign=1051&utm_source=git)** | Houlton, ME, United States | On Site | Dec 31 |
+| ↳ | **[PT Retail Ops Intern - Internal](https://jobright.ai/jobs/info/6b049f6213646880439e38a8?utm_campaign=1051&utm_source=git)** | Bucksport, ME, United States | On Site | Dec 31 |
+| ↳ | **[PT Retail Ops Intern - Internal](https://jobright.ai/jobs/info/6b049f822d88b678f1177de6?utm_campaign=1051&utm_source=git)** | Brewer, ME, United States | On Site | Dec 31 |
 | **[BrandSafway](https://www.brandsafway.com/)** | **[Intern, Sales](https://jobright.ai/jobs/info/6b0f2a6b3537ca63765f4950?utm_campaign=1051&utm_source=git)** | West Valley City, UT, United States | On Site | Dec 31 |
 | ↳ | **[Sales & Business Development Intern](https://jobright.ai/jobs/info/6afc9be194232f5ac42cfc9b?utm_campaign=1051&utm_source=git)** | Canton, MA, United States | On Site | Dec 31 |
 | **[NexTech Solutions LLC](https://nextechsol.com/)** | **[Sales Fulfillment & Operations Analyst Intern](https://jobright.ai/jobs/info/6b112f483cc7346fb0b2b5ba?utm_campaign=1051&utm_source=git)** | Gainesville, VA, United States | On Site | Dec 31 |
@@ -151,10 +157,4 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Paid Summer Sales Internship - No Experience + Training](https://jobright.ai/jobs/info/6b36486b58d1f6812415217f?utm_campaign=1051&utm_source=git)** | Miami Beach, FL, United States | On Site | Dec 31 |
 | ↳ | **[Paid Summer Sales Internship - No Experience + Training](https://jobright.ai/jobs/info/6b3648696887318a209cfa43?utm_campaign=1051&utm_source=git)** | Menifee, CA, United States | On Site | Dec 31 |
 | ↳ | **[Paid Summer Sales Internship - No Experience + Training](https://jobright.ai/jobs/info/6b3648646887318a209cfa3e?utm_campaign=1051&utm_source=git)** | Santa Barbara, CA, United States | On Site | Dec 31 |
-| ↳ | **[Paid Summer Sales Internship - No Experience + Training](https://jobright.ai/jobs/info/6b3648634d43cd23618cd914?utm_campaign=1051&utm_source=git)** | Horizon West, FL, United States | On Site | Dec 31 |
-| ↳ | **[Paid Summer Sales Internship - No Experience + Training](https://jobright.ai/jobs/info/6b364863d5e448a481eb739d?utm_campaign=1051&utm_source=git)** | Costa Mesa, CA, United States | On Site | Dec 31 |
-| ↳ | **[Paid Summer Sales Internship - No Experience + Training](https://jobright.ai/jobs/info/6b36486358d1f6812415217a?utm_campaign=1051&utm_source=git)** | The Woodlands, TX, United States | On Site | Dec 31 |
-| ↳ | **[Paid Summer Sales Internship - No Experience + Training](https://jobright.ai/jobs/info/6b3648636887318a209cfa3d?utm_campaign=1051&utm_source=git)** | Tulare, CA, United States | On Site | Dec 31 |
-| ↳ | **[Paid Summer Sales Internship - No Experience + Training](https://jobright.ai/jobs/info/6b364863dc2f7ffbf87d76e1?utm_campaign=1051&utm_source=git)** | Cloverleaf, TX, United States | On Site | Dec 31 |
-| ↳ | **[Paid Summer Sales Internship - No Experience + Training](https://jobright.ai/jobs/info/6b3648636887318a209cfa3c?utm_campaign=1051&utm_source=git)** | Lakewood, CO, United States | On Site | Dec 31 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
