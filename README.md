@@ -57,6 +57,8 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Southern Poverty Law Center](http://www.splcenter.org)** | **[Intern, Development - Major Gifts and Institutional Giving (Summer 2027)](https://jobright.ai/jobs/info/6b258c5cb389ac6326ac1c3b?utm_campaign=1051&utm_source=git)** | Atlanta, GA, United States | Remote | Jan 01 |
+| **[Valley Automotive Group](http://www.valleytruckcenters.net/)** | **[Sales & Business Development Intern](https://jobright.ai/jobs/info/6b0095050f536e0ba72753a6?utm_campaign=1051&utm_source=git)** | Cleveland, OH, United States | On Site | Jan 01 |
 | **[Perry Street Partners](https://perrystreetpartners.co)** | **[M&A Sourcing Internship](https://jobright.ai/jobs/info/6b384568dc2f7ffbf87dccc6?utm_campaign=1051&utm_source=git)** | United States | On Site | Jan 01 |
 | **[Cell Signaling Technology (CST)](https://www.cellsignal.com)** | **[Business Development Internship](https://jobright.ai/jobs/info/6b3817dc6887318a209d4d3d?utm_campaign=1051&utm_source=git)** | Danvers, MA, United States | On Site | Jan 01 |
 | **[Puig](https://www.puig.com/en/)** | **[Commercial Intern / Latam Distributors](https://jobright.ai/jobs/info/6b381ee54d43cd23618d2d07?utm_campaign=1051&utm_source=git)** | Miami, FL, United States | Hybrid | Jan 01 |
@@ -88,9 +90,9 @@ For a complete list, click the following sortable link below:
 | **[Saputo Inc.](http://www.saputo.com/)** | **[Intern, Sales Operations and Analyst](https://jobright.ai/jobs/info/6b1b421349662caa721b0eab?utm_campaign=1051&utm_source=git)** | Port Coquitlam, BC, Canada | On Site | Jan 01 |
 | **[Ross Stores, Inc.](http://rossstores.com/#)** | **[Winternship 2027 - LABO](https://jobright.ai/jobs/info/6aa86069a77a53f5a15791d5?utm_campaign=1051&utm_source=git)** | Los Angeles, CA, United States | On Site | Jan 01 |
 | **[Scotlynn](http://scotlynn.com)** | **[Logistics Account Manager Associate - Internship](https://jobright.ai/jobs/info/6ae2aea2de23f466ec8c82ad?utm_campaign=1051&utm_source=git)** | Greenville, SC, United States | On Site | Jan 01 |
+| ↳ | **[Logistics Account Manager Associate - Internship](https://jobright.ai/jobs/info/6ae2aea8eb7e8f715a60fa12?utm_campaign=1051&utm_source=git)** | Fort Myers, FL, United States | On Site | Jan 01 |
 | ↳ | **[Logistics Account Manager Associate - Internship](https://jobright.ai/jobs/info/6ae2aea3eb7e8f715a60fa0f?utm_campaign=1051&utm_source=git)** | Tampa, FL, United States | On Site | Jan 01 |
 | ↳ | **[Logistics Account Manager Associate - Internship](https://jobright.ai/jobs/info/6ae2aea605a39c3e2c71bff7?utm_campaign=1051&utm_source=git)** | Indianapolis, IN, United States | On Site | Jan 01 |
-| ↳ | **[Logistics Account Manager Associate - Internship](https://jobright.ai/jobs/info/6ae2aea8eb7e8f715a60fa12?utm_campaign=1051&utm_source=git)** | Fort Myers, FL, United States | On Site | Jan 01 |
 | **[S&P Global](https://www.spglobal.com)** | **[Summer intern, Inside Sales](https://jobright.ai/jobs/info/6b1ba50a51e49f5c74bc927f?utm_campaign=1051&utm_source=git)** | New York, NY, United States | On Site | Jan 01 |
 | **[StepStone Group](https://www.stepstonegroup.com)** | **[2027 Venture Capital Business Development Summer Associate](https://jobright.ai/jobs/info/6a70b2ce71acd469eed9f0c2?utm_campaign=1051&utm_source=git)** | Baltimore, MD, United States | Hybrid | Jan 01 |
 | **[S&P Global](https://www.spglobal.com)** | **[Summer Intern, Americas Client Coverage](https://jobright.ai/jobs/info/6b1b967649662caa721b252b?utm_campaign=1051&utm_source=git)** | New York, NY, United States | On Site | Jan 01 |
@@ -105,13 +107,13 @@ For a complete list, click the following sortable link below:
 | **[Textron](http://textron.com)** | **[2027 Internship - Sales Operations (SDP)](https://jobright.ai/jobs/info/6b3758e52b2a00ec06fcf0a0?utm_campaign=1051&utm_source=git)** | Wichita, KS, United States | On Site | Jan 01 |
 | **[Marshall+Sterling](https://www.marshallsterling.com/)** | **[Sales Intern-Property+Casualty](https://jobright.ai/jobs/info/6b374b2e4d43cd23618d07a1?utm_campaign=1051&utm_source=git)** | Shelton, CT, United States | On Site | Jan 01 |
 | **[ASTM International](http://www.astm.org)** | **[Intern, Global Business Development and Strat](https://jobright.ai/jobs/info/6b3756014d43cd23618d08f5?utm_campaign=1051&utm_source=git)** | Washington, DC, United States | Hybrid | Jan 01 |
-| **[Marshall+Sterling](https://www.marshallsterling.com/)** | **[Sales Intern-Property+Casualty](https://jobright.ai/jobs/info/6b374b31d5e448a481eba0c0?utm_campaign=1051&utm_source=git)** | Poughkeepsie, NY, United States | On Site | Jan 01 |
-| ↳ | **[Sales Intern-Property+Casualty](https://jobright.ai/jobs/info/6b37676b6887318a209d2c48?utm_campaign=1051&utm_source=git)** | Middletown, New York, United States | On Site | Jan 01 |
-| ↳ | **[Sales Intern](https://jobright.ai/jobs/info/6b374b2ad5e448a481eba0b9?utm_campaign=1051&utm_source=git)** | Fort Lauderdale, FL, United States | On Site | Jan 01 |
-| ↳ | **[Sales Intern](https://jobright.ai/jobs/info/6b374b0fdc2f7ffbf87da4c0?utm_campaign=1051&utm_source=git)** | Latham, NY, United States | On Site | Jan 01 |
-| ↳ | **[Sales Intern](https://jobright.ai/jobs/info/6b374b2c4d43cd23618d079f?utm_campaign=1051&utm_source=git)** | Charlotte Amalie, VI, United States Virgin Islands | On Site | Jan 01 |
+| **[Marshall+Sterling](https://www.marshallsterling.com/)** | **[Sales Intern-Property+Casualty](https://jobright.ai/jobs/info/6b37676b6887318a209d2c48?utm_campaign=1051&utm_source=git)** | Middletown, New York, United States | On Site | Jan 01 |
+| ↳ | **[Sales Intern-Property+Casualty](https://jobright.ai/jobs/info/6b374b31d5e448a481eba0c0?utm_campaign=1051&utm_source=git)** | Poughkeepsie, NY, United States | On Site | Jan 01 |
 | ↳ | **[Sales Intern](https://jobright.ai/jobs/info/6b374b0fdc2f7ffbf87da4bf?utm_campaign=1051&utm_source=git)** | Poughkeepsie, NY, United States | On Site | Jan 01 |
-| ↳ | **[Sales Intern](https://jobright.ai/jobs/info/6b374b1e6887318a209d2943?utm_campaign=1051&utm_source=git)** | Christiansted, VI, United States Virgin Islands | On Site | Jan 01 |
+| ↳ | **[Sales Intern](https://jobright.ai/jobs/info/6b374b0fdc2f7ffbf87da4c0?utm_campaign=1051&utm_source=git)** | Latham, NY, United States | On Site | Jan 01 |
+| ↳ | **[Sales Intern](https://jobright.ai/jobs/info/6b374b2ad5e448a481eba0b9?utm_campaign=1051&utm_source=git)** | Fort Lauderdale, FL, United States | On Site | Jan 01 |
+| ↳ | **[Sales Intern](https://jobright.ai/jobs/info/6b374b31dc2f7ffbf87da4db?utm_campaign=1051&utm_source=git)** | Christiansted, VI, United States Virgin Islands | On Site | Jan 01 |
+| ↳ | **[Sales Intern](https://jobright.ai/jobs/info/6b374b2c4d43cd23618d079f?utm_campaign=1051&utm_source=git)** | Charlotte Amalie, VI, United States Virgin Islands | On Site | Jan 01 |
 | **[LOFT](https://www.loft.com)** | **[Sales Associate](https://jobright.ai/jobs/info/6b04a5032d88b678f117854c?utm_campaign=1051&utm_source=git)** | Columbia, SC, United States | On Site | Jan 01 |
 | **[Marshall+Sterling](https://www.marshallsterling.com/)** | **[Sales Intern-Property+Casualty](https://jobright.ai/jobs/info/6b374b2bdc2f7ffbf87da4d7?utm_campaign=1051&utm_source=git)** | Latham, NY, United States | On Site | Jan 01 |
 | **[Solenis](http://solenis.com/)** | **[Retail Account Representative - Intern](https://jobright.ai/jobs/info/6adc017646a8cabdc1ff5ef5?utm_campaign=1051&utm_source=git)** | Dallas, TX, United States | On Site | Jan 01 |
@@ -137,13 +139,13 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Global Sourcing Intern](https://jobright.ai/jobs/info/6b3741404d43cd23618d0680?utm_campaign=1051&utm_source=git)** | Chesapeake, VA, United States | On Site | Dec 31 |
 | **[Lotus Sales](www.lotussales.co)** | **[Paid Summer Sales Internship - No Experience + Training](https://jobright.ai/jobs/info/6b354b454c09c305ccd922c3?utm_campaign=1051&utm_source=git)** | Bend, OR, United States | On Site | Dec 31 |
 | ↳ | **[Paid Summer Sales Internship - No Experience + Training](https://jobright.ai/jobs/info/6b34f6e12b2e0b30a5247975?utm_campaign=1051&utm_source=git)** | Danvers, MA, United States | On Site | Dec 31 |
+| ↳ | **[Paid Summer Sales Internship - No Experience + Training](https://jobright.ai/jobs/info/6b3664812b2a00ec06fcc34d?utm_campaign=1051&utm_source=git)** | Merced, CA, United States | On Site | Dec 31 |
+| ↳ | **[Paid Summer Sales Internship - No Experience + Training](https://jobright.ai/jobs/info/6b354b5fdc2f7ffbf87d4a4c?utm_campaign=1051&utm_source=git)** | Newton, MA, United States | On Site | Dec 31 |
 | ↳ | **[Paid Summer Sales Internship - No Experience + Training](https://jobright.ai/jobs/info/6b364862dc2f7ffbf87d76dd?utm_campaign=1051&utm_source=git)** | Potsdam, NY, United States | On Site | Dec 31 |
 | ↳ | **[Paid Summer Sales Internship - No Experience + Training](https://jobright.ai/jobs/info/6b34a2827705faf5cbe8ec8b?utm_campaign=1051&utm_source=git)** | Patchogue, NY, United States | On Site | Dec 31 |
 | ↳ | **[Paid Summer Sales Internship - No Experience + Training](https://jobright.ai/jobs/info/6b354b4ddc2f7ffbf87d4a43?utm_campaign=1051&utm_source=git)** | Bellingham, WA, United States | On Site | Dec 31 |
-| ↳ | **[Paid Summer Sales Internship - No Experience + Training](https://jobright.ai/jobs/info/6b354b5fdc2f7ffbf87d4a4c?utm_campaign=1051&utm_source=git)** | Newton, MA, United States | On Site | Dec 31 |
-| ↳ | **[Paid Summer Sales Internship - No Experience + Training](https://jobright.ai/jobs/info/6b3664812b2a00ec06fcc34d?utm_campaign=1051&utm_source=git)** | Merced, CA, United States | On Site | Dec 31 |
-| ↳ | **[Paid Summer Sales Internship - No Experience + Training](https://jobright.ai/jobs/info/6b352f3223c9935090aeb4f1?utm_campaign=1051&utm_source=git)** | Urban Honolulu, HI, United States | On Site | Dec 31 |
 | ↳ | **[Paid Summer Sales Internship - No Experience + Training](https://jobright.ai/jobs/info/6b352f2bdc2f7ffbf87d3e24?utm_campaign=1051&utm_source=git)** | Hamden, CT, United States | On Site | Dec 31 |
+| ↳ | **[Paid Summer Sales Internship - No Experience + Training](https://jobright.ai/jobs/info/6b352f3223c9935090aeb4f1?utm_campaign=1051&utm_source=git)** | Urban Honolulu, HI, United States | On Site | Dec 31 |
 | **[Goldman Sachs](https://www.goldmansachs.com)** | **[2028 / Americas / New York / Asset & Wealth Management, Client Solutions (Sales) / Summer Analyst](https://jobright.ai/jobs/info/6b373418d5e448a481eb9e41?utm_campaign=1051&utm_source=git)** | New York, NY, United States | On Site | Dec 31 |
 | ↳ | **[2028 / Americas / Salt Lake City / Asset & Wealth Management, Alternatives Client Strategies / Summer Analyst](https://jobright.ai/jobs/info/6b373411dc2f7ffbf87da246?utm_campaign=1051&utm_source=git)** | Salt Lake City, UT, United States | On Site | Dec 31 |
 | ↳ | **[2028 / Americas / New York / Asset & Wealth Management, Alternatives Client Strategies / Summer Analyst](https://jobright.ai/jobs/info/6b373407d5e448a481eb9e35?utm_campaign=1051&utm_source=git)** | New York, NY, United States | On Site | Dec 31 |
@@ -153,8 +155,6 @@ For a complete list, click the following sortable link below:
 | **[Lotus Sales](www.lotussales.co)** | **[Paid Summer Sales Internship - No Experience + Training](https://jobright.ai/jobs/info/6b34bea515592f2f616f6eae?utm_campaign=1051&utm_source=git)** | Peabody, MA, United States | On Site | Dec 31 |
 | ↳ | **[Paid Summer Sales Internship - No Experience + Training](https://jobright.ai/jobs/info/6b34bea27705faf5cbe8ef25?utm_campaign=1051&utm_source=git)** | Vineland, NJ, United States | On Site | Dec 31 |
 | ↳ | **[Paid Summer Sales Internship - No Experience + Training](https://jobright.ai/jobs/info/6b35838523c9935090aed62c?utm_campaign=1051&utm_source=git)** | Philadelphia, PA, United States | On Site | Dec 31 |
-| ↳ | **[Paid Summer Sales Internship - No Experience + Training](https://jobright.ai/jobs/info/6b3648622b2a00ec06fcbfbc?utm_campaign=1051&utm_source=git)** | West Palm Beach, FL, United States | On Site | Dec 31 |
 | ↳ | **[Paid Summer Sales Internship - No Experience + Training](https://jobright.ai/jobs/info/6b352f2a23c9935090aeb4df?utm_campaign=1051&utm_source=git)** | Palatine, IL, United States | On Site | Dec 31 |
-| ↳ | **[Paid Summer Sales Internship - No Experience + Training](https://jobright.ai/jobs/info/6b3583824c09c305ccd93726?utm_campaign=1051&utm_source=git)** | Fairfield, CT, United States | On Site | Dec 31 |
-| ↳ | **[Paid Summer Sales Internship - No Experience + Training](https://jobright.ai/jobs/info/6b34bea67705faf5cbe8ef2d?utm_campaign=1051&utm_source=git)** | Towson, MD, United States | On Site | Dec 31 |
+| ↳ | **[Paid Summer Sales Internship - No Experience + Training](https://jobright.ai/jobs/info/6b3648622b2a00ec06fcbfbc?utm_campaign=1051&utm_source=git)** | West Palm Beach, FL, United States | On Site | Dec 31 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
